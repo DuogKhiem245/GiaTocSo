@@ -1,7 +1,4 @@
-// Độ bo góc chuẩn của ứng dụng (thẻ, nút, ô nhập, ảnh...).
-// Cách dùng:
-//   borderRadius: AppRadius.lgAll
-//   Radius.circular(AppRadius.md)
+// Độ bo góc chuẩn: AppRadius.md (số), AppRadius.lgAll (BorderRadius).
 
 import 'package:flutter/painting.dart';
 
@@ -18,10 +15,10 @@ abstract final class AppRadius {
   /// 20px
   static const double xl = 20;
 
-  /// 9999px: bo tròn hoàn toàn (nút dạng viên thuốc, ảnh đại diện tròn).
+  /// 9999px: bo tròn hoàn toàn.
   static const double full = 9999;
 
-  // BorderRadius dựng sẵn, bo đều 4 góc.
+  // BorderRadius bo đều 4 góc.
   static const BorderRadius smAll = BorderRadius.all(Radius.circular(sm));
   static const BorderRadius mdAll = BorderRadius.all(Radius.circular(md));
   static const BorderRadius lgAll = BorderRadius.all(Radius.circular(lg));
