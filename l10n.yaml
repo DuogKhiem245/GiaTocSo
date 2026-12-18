@@ -1,0 +1,6 @@
+# Cấu hình sinh code đa ngôn ngữ (flutter gen-l10n)
+arb-dir: lib/l10n                      # thư mục chứa các file .arb
+template-arb-file: app_vi.arb          # file gốc: tiếng Việt là ngôn ngữ chính
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations         # dùng: AppLocalizations.of(context).xxx
+nullable-getter: false                # of(context) không null, khỏi phải viết dấu !

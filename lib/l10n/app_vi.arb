@@ -1,3 +1,28 @@
 {
-  "@@locale": "vi"
+  "@@locale": "vi",
+
+  "appTitle": "Gia Tộc Số",
+  "@appTitle": {
+    "description": "Tên ứng dụng"
+  },
+
+  "welcome": "Chào mừng đến với Gia Tộc Số",
+  "@welcome": {
+    "description": "Câu chào ở màn hình đầu tiên"
+  },
+
+  "language": "Ngôn ngữ",
+  "@language": {
+    "description": "Nhãn mục chọn ngôn ngữ trong cài đặt"
+  },
+
+  "memberCount": "{count, plural, =0{Chưa có thành viên} other{{count} thành viên}}",
+  "@memberCount": {
+    "description": "Số thành viên trong dòng họ",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

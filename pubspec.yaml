@@ -20,6 +20,9 @@ dependencies:
   foldable: ^1.0.5
   google_fonts: ^9.0.0
   permission_handler: ^13.1.1
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.3
 
 dev_dependencies:
   flutter_test:
@@ -30,3 +33,6 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  # Bật sinh code đa ngôn ngữ từ các file .arb (xem l10n.yaml)
+  generate: true
