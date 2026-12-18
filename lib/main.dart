@@ -1,3 +1,4 @@
+import 'package:gia_toc_so/core/theme/app_theme.dart';
 import 'package:gia_toc_so/l10n/app_localizations.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,9 +15,7 @@ class MyApp extends StatelessWidget {
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
+      theme: AppTheme.light,
       home: const MyHomePage(title: 'Flutter Demo Home Page'),
     );
   }
