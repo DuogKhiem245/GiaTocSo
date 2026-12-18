@@ -1,0 +1,2 @@
+# Tính năng: Cài đặt: ngôn ngữ, giao diện, sao lưu
+# Thư mục này: Model dữ liệu có fromJson/toJson; được chuyển (map) sang entity ở tầng domain.

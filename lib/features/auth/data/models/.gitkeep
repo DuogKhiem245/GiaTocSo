@@ -1,0 +1,2 @@
+# Tính năng: Đăng nhập / đăng ký / quản lý phiên người dùng
+# Thư mục này: Model dữ liệu có fromJson/toJson; được chuyển (map) sang entity ở tầng domain.

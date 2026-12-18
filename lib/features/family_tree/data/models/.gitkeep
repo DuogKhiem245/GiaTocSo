@@ -1,0 +1,2 @@
+# Tính năng: Vẽ và duyệt cây gia phả (tính năng lõi)
+# Thư mục này: Model dữ liệu có fromJson/toJson; được chuyển (map) sang entity ở tầng domain.

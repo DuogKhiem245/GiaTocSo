@@ -1,0 +1,2 @@
+# Tính năng: Hồ sơ thành viên: thông tin cá nhân, ảnh, quan hệ
+# Thư mục này: Model dữ liệu có fromJson/toJson; được chuyển (map) sang entity ở tầng domain.
