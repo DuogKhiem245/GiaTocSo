@@ -36,3 +36,9 @@ flutter:
 
   # Bật sinh code đa ngôn ngữ từ các file .arb (xem l10n.yaml)
   generate: true
+
+  assets:
+    - lib/assets/images/logo/
+    - lib/assets/images/onboarding/
+    - lib/assets/images/icons/
+    - lib/assets/images/samples/

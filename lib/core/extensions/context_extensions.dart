@@ -1,5 +1,6 @@
 // Extension cho BuildContext: context.l10n, context.colorScheme, context.textTheme...
 
+import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoPageRoute;
 import 'package:flutter/widgets.dart';
 import 'package:gia_toc_so/l10n/app_localizations.dart';
 import 'package:material_ui/material_ui.dart'
@@ -23,4 +24,14 @@ extension ContextExtensions on BuildContext {
 
   /// Kích thước màn hình.
   Size get screenSize => MediaQuery.sizeOf(this);
+
+  /// Mở màn hình mới.
+  void push(Widget page) =>
+      Navigator.of(this).push<void>(CupertinoPageRoute(builder: (_) => page));
+
+  /// Mở màn hình mới và bỏ hết các màn hình trước đó.
+  void pushAndClear(Widget page) => Navigator.of(this).pushAndRemoveUntil<void>(
+    CupertinoPageRoute(builder: (_) => page),
+    (_) => false,
+  );
 }

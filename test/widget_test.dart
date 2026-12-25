@@ -1,13 +1,13 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:gia_toc_so/core/theme/app_colors.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gia_toc_so/main.dart';
+import 'package:gia_toc_so/features/theme_preview/theme_preview_page.dart';
 
 void main() {
   testWidgets('Preview both palettes and text styles', (tester) async {
     await tester.binding.setSurfaceSize(const Size(320, 640));
     addTearDown(() => tester.binding.setSurfaceSize(null));
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(const MaterialApp(home: ThemePreviewPage()));
     expect(find.text('#F3DDD6'), findsOneWidget);
     await tester.tap(find.byTooltip('Chuyển sang tối'));
     await tester.pumpAndSettle();

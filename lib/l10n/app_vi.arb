@@ -1,21 +1,17 @@
 {
   "@@locale": "vi",
-
   "appTitle": "Gia Tộc Số",
   "@appTitle": {
     "description": "Tên ứng dụng"
   },
-
   "welcome": "Chào mừng đến với Gia Tộc Số",
   "@welcome": {
     "description": "Câu chào ở màn hình đầu tiên"
   },
-
   "language": "Ngôn ngữ",
   "@language": {
     "description": "Nhãn mục chọn ngôn ngữ trong cài đặt"
   },
-
   "memberCount": "{count, plural, =0{Chưa có thành viên} other{{count} thành viên}}",
   "@memberCount": {
     "description": "Số thành viên trong dòng họ",
@@ -24,5 +20,157 @@
         "type": "int"
       }
     }
-  }
+  },
+  "splashTagline": "Gìn giữ nguồn cội – Kết nối thế hệ",
+  "splashLoading": "Đang khởi tạo không gian gia phả…",
+  "skip": "Bỏ qua",
+  "next": "Tiếp tục",
+  "start": "Bắt đầu",
+  "back": "Quay lại",
+  "onboardingTitle1": "Mỗi gia đình đều\ncó một cội nguồn",
+  "onboardingBody1": "Số hóa cây gia phả, lưu giữ trọn vẹn thông tin tổ tiên qua nhiều thế hệ một cách trang trọng và bền lâu.",
+  "onboardingTitle2": "Gắn kết những người\ncùng huyết thống",
+  "onboardingBody2": "Dễ dàng khám phá thành viên, tra cứu vai vế xưng hô chuẩn xác và kết nối tình thân giữa các chi họ.",
+  "onboardingTitle3": "Gìn giữ ký ức\ncho mai sau",
+  "onboardingBody3": "Lưu trữ hình ảnh quý giá, nhắc nhở ngày giỗ tổ tiên theo âm lịch và truyền lại những câu chuyện gia tộc.",
+  "signInTitle": "Chào mừng bạn trở lại",
+  "signInSubtitle": "Đăng nhập để tiếp tục quản lý và kết nối gia phả",
+  "email": "Email",
+  "emailHint": "duongminhan@gmail.com",
+  "password": "Mật khẩu",
+  "forgotPassword": "Quên mật khẩu?",
+  "showPassword": "Hiện mật khẩu",
+  "hidePassword": "Ẩn mật khẩu",
+  "signIn": "Đăng nhập",
+  "orSignInWith": "Hoặc đăng nhập bằng",
+  "noAccount": "Chưa có tài khoản?",
+  "signUp": "Đăng ký",
+  "signUpTitle": "Bắt đầu hành trình tìm về nguồn cội",
+  "signUpSubtitle": "Tạo tài khoản để tham gia hoặc khởi tạo gia phả dòng họ",
+  "fullName": "Họ và tên",
+  "fullNameHint": "Dương Minh An",
+  "passwordHint": "Tối thiểu 8 ký tự",
+  "confirmPassword": "Xác nhận mật khẩu",
+  "confirmPasswordHint": "Nhập lại mật khẩu",
+  "agreePrefix": "Tôi đồng ý với ",
+  "termsOfUse": "Điều khoản sử dụng",
+  "agreeAnd": " và ",
+  "privacyPolicy": "Chính sách quyền riêng tư",
+  "agreeSuffix": " của Gia Tộc Số.",
+  "createAccount": "Tạo tài khoản",
+  "orSignUpWith": "Hoặc đăng ký bằng",
+  "haveAccount": "Đã có tài khoản?",
+  "recoverTitle": "Khôi phục mật khẩu",
+  "recoverSubtitle": "Nhập địa chỉ email đã đăng ký. Chúng tôi sẽ gửi liên kết đặt lại mật khẩu để bạn tiếp tục truy cập gia phả.",
+  "accountEmail": "Email tài khoản",
+  "sendResetLink": "Gửi liên kết khôi phục",
+  "resetSentTitle": "Đã gửi liên kết khôi phục",
+  "resetSentBody": "Vui lòng kiểm tra hộp thư {email} (bao gồm mục Thư rác) trong vòng 15 phút.",
+  "@resetSentBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "backToSignIn": "Quay lại đăng nhập",
+  "errorRequired": "Vui lòng không để trống",
+  "errorEmail": "Email chưa hợp lệ",
+  "errorPasswordLength": "Mật khẩu tối thiểu 8 ký tự",
+  "errorPasswordMismatch": "Mật khẩu xác nhận chưa khớp",
+  "errorTerms": "Bạn cần đồng ý điều khoản để tiếp tục",
+  "errorYear": "Năm chưa hợp lệ",
+  "comingSoon": "Tính năng này sẽ có ở bước sau.",
+  "ok": "Đồng ý",
+  "greeting": "Xin chào, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "yourClans": "Gia tộc của bạn",
+  "joinedClans": "Đã tham gia ({count})",
+  "@joinedClans": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clanStats": "{members} thành viên · {generations} thế hệ",
+  "@clanStats": {
+    "placeholders": {
+      "members": {
+        "type": "int"
+      },
+      "generations": {
+        "type": "int"
+      }
+    }
+  },
+  "roleAdmin": "Quản trị viên",
+  "roleMember": "Thành viên",
+  "clanActive": "Đang sử dụng",
+  "clanSwitch": "Chuyển sang",
+  "noClanTitle": "Bạn chưa tham gia gia tộc nào",
+  "noClanBody": "Hãy khởi tạo gia phả mới cho dòng họ của mình hoặc nhập mã mời để kết nối với gia đình.",
+  "createNewClan": "Tạo gia tộc mới",
+  "joinClan": "Tham gia gia tộc",
+  "createClanTitle": "Khởi tạo gia tộc",
+  "crestTitle": "Ảnh gia huy hoặc đại diện",
+  "crestHint": "Định dạng JPG, PNG · Tối đa 5MB",
+  "uploadPhoto": "Tải ảnh lên",
+  "clanName": "Tên gia tộc *",
+  "clanNameHint": "Ví dụ: Dương Tộc",
+  "clanSurname": "Họ của gia tộc *",
+  "clanSurnameHint": "Ví dụ: Dương",
+  "clanYear": "Năm hình thành",
+  "optional": "Không bắt buộc",
+  "hometown": "Quê quán, địa phương *",
+  "hometownHint": "Ví dụ: Tiền Giang, Việt Nam",
+  "rootPerson": "Người làm gốc cây gia phả",
+  "rootPersonHint": "Ví dụ: Cụ Dương Văn Minh",
+  "clanAbout": "Giới thiệu gia tộc",
+  "clanAboutHint": "Đôi nét về nguồn gốc, truyền thống của dòng họ",
+  "privacy": "Quyền riêng tư",
+  "privacyRequest": "Cho phép gửi yêu cầu tham gia",
+  "privacyRequestBody": "Thành viên có mã mời hoặc liên kết có thể gửi yêu cầu chờ bạn phê duyệt.",
+  "privacyPrivate": "Riêng tư hoàn toàn",
+  "privacyPrivateBody": "Chỉ những người được quản trị viên mời trực tiếp mới có thể tham gia.",
+  "adminHint": "Khi khởi tạo thành công, tài khoản của bạn sẽ mặc định trở thành Quản trị viên của gia tộc này.",
+  "createClan": "Tạo gia tộc",
+  "joinClanTitle": "Tìm về gia tộc của bạn",
+  "inviteCode": "Mã mời gia tộc",
+  "findClan": "Tìm gia tộc",
+  "scanQr": "Quét mã QR",
+  "openLink": "Mở liên kết",
+  "clanNotFound": "Không tìm thấy gia tộc với mã này",
+  "searchResult": "Kết quả tìm thấy",
+  "hometownValue": "Quê quán: {place}",
+  "@hometownValue": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "messageToAdmin": "Lời nhắn gửi quản trị viên",
+  "messageToAdminHint": "Con là Dương Minh An, cháu nội ông Dương Quốc Hùng (Chi 1).",
+  "sendJoinRequest": "Gửi yêu cầu tham gia",
+  "requestPending": "Yêu cầu đang chờ phê duyệt",
+  "requestPendingBody": "Quản trị viên {clan} đã nhận được yêu cầu của bạn và sẽ phản hồi sớm nhất.",
+  "@requestPendingBody": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      }
+    }
+  },
+  "tabHome": "Trang chủ",
+  "tabTree": "Gia phả",
+  "tabCalendar": "Lịch",
+  "tabHeirlooms": "Kỷ vật",
+  "tabProfile": "Cá nhân"
 }

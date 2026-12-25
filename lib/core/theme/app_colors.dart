@@ -12,6 +12,9 @@ abstract final class AppColors {
   /// dùng màu này (cỡ lớn; tránh đoạn chữ nhỏ trên nền tối).
   static const Color primary = Color(0xFFB04650);
 
+  /// Đỏ rượu đậm: nền khung logo.
+  static const Color primaryDark = Color(0xFF5B1921);
+
   /// Chữ và icon nằm trên nền primary.
   static const Color onPrimary = Color(0xFFFFFCF5);
 
