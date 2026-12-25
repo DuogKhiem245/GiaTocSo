@@ -1,75 +1,87 @@
-// ThemeData sáng/tối, ghép từ AppPalette và AppTextStyles.
+// ThemeData sáng/tối, ghép từ AppColors và AppTextStyles.
 // Dùng: theme: AppTheme.light, darkTheme: AppTheme.dark.
 // Widget thuần Cupertino: CupertinoApp(theme: AppTheme.cupertinoLight).
 
-import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoThemeData;
-import 'package:material_ui/material_ui.dart'
-    show Brightness, ColorScheme, DividerThemeData, ThemeData;
 
-import 'app_palette.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'app_colors.dart';
 import 'app_text_styles.dart';
 
 abstract final class AppTheme {
+  static const ColorScheme _lightScheme = ColorScheme(
+    brightness: Brightness.light,
+    primary: AppColors.primary,
+    onPrimary: AppColors.onPrimary,
+    primaryContainer: AppColors.primaryContainer,
+    onPrimaryContainer: AppColors.onSurface,
+    secondary: AppColors.accent,
+    onSecondary: AppColors.onSurface,
+    secondaryContainer: AppColors.primaryContainer,
+    onSecondaryContainer: AppColors.onSurface,
+    error: AppColors.error,
+    onError: AppColors.onPrimary,
+    surface: AppColors.surface,
+    onSurface: AppColors.onSurface,
+    onSurfaceVariant: AppColors.onSurfaceVariant,
+    outline: AppColors.border,
+    outlineVariant: AppColors.border,
+  );
+
+  static const ColorScheme _darkScheme = ColorScheme(
+    brightness: Brightness.dark,
+    primary: AppColors.primary,
+    onPrimary: AppColors.onPrimary,
+    primaryContainer: AppDarkColors.primaryContainer,
+    onPrimaryContainer: AppDarkColors.onSurface,
+    secondary: AppColors.accent,
+    onSecondary: AppColors.onSurface, // chữ đậm trên vàng đồng
+    secondaryContainer: AppDarkColors.primaryContainer,
+    onSecondaryContainer: AppDarkColors.onSurface,
+    error: AppColors.error,
+    onError: AppColors.onPrimary,
+    surface: AppDarkColors.surface,
+    onSurface: AppDarkColors.onSurface,
+    onSurfaceVariant: AppDarkColors.onSurfaceVariant,
+    outline: AppDarkColors.border,
+    outlineVariant: AppDarkColors.border,
+  );
+
   /// Theme sáng.
-  static ThemeData get light => _build(AppPalette.light, Brightness.light);
+  static ThemeData get light => _build(_lightScheme, AppColors.background);
 
   /// Theme tối.
-  static ThemeData get dark => _build(AppPalette.dark, Brightness.dark);
+  static ThemeData get dark => _build(_darkScheme, AppDarkColors.background);
 
   /// Cupertino bản sáng.
   static CupertinoThemeData get cupertinoLight =>
-      _cupertino(AppPalette.light, Brightness.light);
+      _cupertino(_lightScheme, AppColors.background);
 
   /// Cupertino bản tối.
   static CupertinoThemeData get cupertinoDark =>
-      _cupertino(AppPalette.dark, Brightness.dark);
+      _cupertino(_darkScheme, AppDarkColors.background);
 
-  // Material không đổi font cho widget Cupertino, nên khai báo riêng ở đây.
-  static CupertinoThemeData _cupertino(AppPalette p, Brightness brightness) {
-    return CupertinoThemeData(
-      brightness: brightness,
-      primaryColor: p.primary,
-      primaryContrastingColor: p.onPrimary,
-      scaffoldBackgroundColor: p.background,
-      barBackgroundColor: p.surface,
-      textTheme: AppTextStyles.cupertinoTextThemeFor(p),
+  static ThemeData _build(ColorScheme colors, Color background) {
+    return ThemeData(
+      colorScheme: colors,
+      scaffoldBackgroundColor: background,
+      dividerColor: colors.outline,
+      dividerTheme: DividerThemeData(color: colors.outline),
+      textTheme: AppTextStyles.textThemeFor(colors),
+      cupertinoOverrideTheme: _cupertino(colors, background),
     );
   }
 
-  static ThemeData _build(AppPalette p, Brightness brightness) {
-    final scheme = ColorScheme(
-      brightness: brightness,
-      primary: p.primary,
-      onPrimary: p.onPrimary,
-      primaryContainer: p.primaryContainer,
-      onPrimaryContainer: p.primaryHover,
-      secondary: p.accent,
-      onSecondary: p.onPrimary,
-      secondaryContainer: p.accentContainer,
-      onSecondaryContainer: p.onSurface,
-      error: p.error,
-      onError: p.onPrimary,
-      errorContainer: p.errorContainer,
-      onErrorContainer: p.error,
-      surface: p.surface,
-      onSurface: p.onSurface,
-      onSurfaceVariant: p.onSurfaceVariant,
-      surfaceContainerLow: p.surfaceSubtle,
-      outline: p.border,
-      outlineVariant: p.borderStrong,
-    );
-
-    return ThemeData(
-      useMaterial3: true,
-      brightness: brightness,
-      colorScheme: scheme,
-      scaffoldBackgroundColor: p.background,
-      dividerColor: p.border,
-      dividerTheme: DividerThemeData(color: p.border),
-      textTheme: AppTextStyles.textThemeFor(p),
-      cupertinoOverrideTheme: _cupertino(p, brightness),
-      // Bộ màu riêng (có success...): đọc bằng context.colors.
-      extensions: [p],
+  // Material không đổi font cho widget Cupertino, nên khai báo riêng ở đây.
+  static CupertinoThemeData _cupertino(ColorScheme colors, Color background) {
+    return CupertinoThemeData(
+      brightness: colors.brightness,
+      primaryColor: colors.primary,
+      primaryContrastingColor: colors.onPrimary,
+      scaffoldBackgroundColor: background,
+      barBackgroundColor: colors.surface,
+      textTheme: AppTextStyles.cupertinoTextThemeFor(colors),
     );
   }
 }

@@ -1,7 +1,6 @@
-// Extension cho BuildContext: context.l10n, context.colors, context.textTheme...
+// Extension cho BuildContext: context.l10n, context.colorScheme, context.textTheme...
 
 import 'package:flutter/widgets.dart';
-import 'package:gia_toc_so/core/theme/app_palette.dart';
 import 'package:gia_toc_so/l10n/app_localizations.dart';
 import 'package:material_ui/material_ui.dart'
     show Brightness, ColorScheme, TextTheme, Theme, ThemeData;
@@ -16,11 +15,8 @@ extension ContextExtensions on BuildContext {
   /// TextTheme.
   TextTheme get textTheme => Theme.of(this).textTheme;
 
-  /// ColorScheme.
-  ColorScheme get colorScheme => Theme.of(this).colorScheme;
-
   /// Bộ màu của app (tự đổi sáng/tối).
-  AppPalette get colors => Theme.of(this).extension<AppPalette>()!;
+  ColorScheme get colorScheme => Theme.of(this).colorScheme;
 
   /// Đang ở giao diện tối.
   bool get isDark => Theme.of(this).brightness == Brightness.dark;

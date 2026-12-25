@@ -1,89 +1,65 @@
-// Bảng màu: AppColors (sáng) và AppDarkColors (tối).
-// Trong widget dùng context.colors.x để tự đổi theo sáng/tối.
+// Bảng màu: AppColors (dùng chung + bản sáng) và AppDarkColors (bản tối).
+// Màu đổi theo sáng/tối: context.colorScheme.surface, .onSurface, .outline (viền)...
+// Màu dùng chung: gọi thẳng AppColors.success, AppColors.accent...
 
 import 'package:flutter/widgets.dart';
 
 abstract final class AppColors {
+  // ======== Dùng chung cho cả sáng và tối ========
+
   // ---- Màu chủ đạo (đỏ rượu vang) ----
-  /// Nút chính, điểm nhấn thương hiệu.
-  static const Color primary = Color(0xFF782F36);
+  /// Nút chính, tiêu đề, icon, điểm nhấn thương hiệu. Chữ màu primary cũng
+  /// dùng màu này (cỡ lớn; tránh đoạn chữ nhỏ trên nền tối).
+  static const Color primary = Color(0xFFB04650);
 
-  /// Nền nhạt của primary.
-  static const Color primaryContainer = Color(0xFFFFEDEC);
-
-  /// Primary khi hover / nhấn.
-  static const Color primaryHover = Color(0xFF5B1921);
+  /// Chữ và icon nằm trên nền primary.
+  static const Color onPrimary = Color(0xFFFFFCF5);
 
   // ---- Màu nhấn (vàng đồng) ----
-  /// Màu nhấn phụ (vàng đồng).
-  static const Color accent = Color(0xFFB39258);
+  /// Làm nổi vài chỗ đặc biệt (huy hiệu Trưởng tộc, ngày giỗ...).
+  static const Color accent = Color(0xFFA9833F);
 
-  /// Nền nhạt của accent.
-  static const Color accentContainer = Color(0xFFFFEED8);
+  // ---- Trạng thái ----
+  // Dùng cho icon, nền, viền; câu thông báo dùng onSurface.
+  /// Thành công.
+  static const Color success = Color(0xFF4A855C);
 
-  // ---- Nền và bề mặt ----
+  /// Cảnh báo.
+  static const Color warning = Color(0xFFBE701C);
+
+  /// Lỗi.
+  static const Color error = Color(0xFFCC4628);
+
+  /// Thông tin.
+  static const Color info = Color(0xFF437DA8);
+
+  // ======== Bản sáng ========
+
+  /// Nền nhạt của primary (mục đang chọn...). Chữ bên trên dùng onSurface.
+  static const Color primaryContainer = Color(0xFFF3DDD6);
+
   /// Nền màn hình.
   static const Color background = Color(0xFFF5EFE3);
 
   /// Thẻ, hộp thoại, ô nhập.
   static const Color surface = Color(0xFFFFFCF5);
 
-  /// Bề mặt phụ, hơi đậm hơn surface.
-  static const Color surfaceSubtle = Color(0xFFF6F0E4);
+  /// Đường viền. Muốn viền đậm thì tăng nét: AppBorderWidth.strong.
+  static const Color border = Color(0xFFD6C8B0);
 
-  // ---- Đường viền ----
-  /// Viền mặc định.
-  static const Color border = Color(0xFFDCD0BB);
-
-  /// Viền đậm.
-  static const Color borderStrong = Color(0xFFCBC6BB);
-
-  // ---- Trạng thái ----
-  /// Thành công.
-  static const Color success = Color(0xFF53674D);
-
-  /// Nền nhạt của success.
-  static const Color successContainer = Color(0xFFE0F8D6);
-
-  /// Lỗi.
-  static const Color error = Color(0xFFB33F3F);
-
-  /// Nền nhạt của error.
-  static const Color errorContainer = Color(0xFFFFEDEB);
-
-  // ---- Màu chữ (bổ sung, không có trong thiết kế) ----
   /// Chữ chính.
-  static const Color onSurface = Color(0xFF2E2520);
+  static const Color onSurface = Color(0xFF1C1C1E);
 
   /// Chữ phụ.
-  static const Color onSurfaceVariant = Color(0xFF6B6259);
-
-  /// Chữ trên nền primary.
-  static const Color onPrimary = Color(0xFFFFFCF5);
+  static const Color onSurfaceVariant = Color(0xFF66605B);
 }
 
-/// Bảng màu tối (đề xuất, chưa có trong thiết kế; chỉnh lại nếu cần).
+/// Bản tối: chỉ gồm các màu khác bản sáng, còn lại lấy từ AppColors.
 abstract final class AppDarkColors {
-  static const Color primary = Color(0xFFD9737D);
-  static const Color primaryContainer = Color(0xFF4A1F25);
-  static const Color primaryHover = Color(0xFFE99AA2);
-
-  static const Color accent = Color(0xFFD4B574);
-  static const Color accentContainer = Color(0xFF3D3020);
-
+  static const Color primaryContainer = Color(0xFF4A2A2D);
   static const Color background = Color(0xFF17110F);
   static const Color surface = Color(0xFF211916);
-  static const Color surfaceSubtle = Color(0xFF2A201C);
-
-  static const Color border = Color(0xFF3D322C);
-  static const Color borderStrong = Color(0xFF54473F);
-
-  static const Color success = Color(0xFF9DBB93);
-  static const Color successContainer = Color(0xFF25301F);
-  static const Color error = Color(0xFFE07A7A);
-  static const Color errorContainer = Color(0xFF3F1D1D);
-
-  static const Color onSurface = Color(0xFFF2E9DC);
-  static const Color onSurfaceVariant = Color(0xFFB5A99B);
-  static const Color onPrimary = Color(0xFF3A0E14);
+  static const Color border = Color(0xFF4A3D36);
+  static const Color onSurface = Color(0xFFF5F5F5);
+  static const Color onSurfaceVariant = Color(0xFFB3ACA6);
 }
