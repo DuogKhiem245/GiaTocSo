@@ -65,7 +65,7 @@ class AppButton extends StatelessWidget {
               Icon(
                 trailingIcon,
                 size: 18,
-                color: context.textTheme.labelLarge!.color,
+                color: foreground,
               ),
           ],
         ),

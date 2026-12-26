@@ -84,7 +84,7 @@ class _ForgotPasswordViewState extends ConsumerState<ForgotPasswordView> {
             ),
           ),
           if (_sentTo != null) ...[AppGap.vXl, ResetSentCard(email: _sentTo!)],
-          AppGap.vXl,
+          AppGap.v3xl,
           const Spacer(),
           const Center(child: BackToSignInButton()),
           AppGap.vSm,

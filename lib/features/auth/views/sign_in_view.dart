@@ -49,7 +49,7 @@ class _SignInViewState extends ConsumerState<SignInView> {
     return AppPage(
       child: Column(
         children: [
-          AppGap.vXxl,
+          AppGap.v2xl,
           const SignInHeader(),
           AppGap.vXl,
           const Spacer(),
@@ -61,9 +61,9 @@ class _SignInViewState extends ConsumerState<SignInView> {
             onForgotPassword: () => context.push(const ForgotPasswordView()),
             onSubmit: _submit,
           ),
-          AppGap.vXl,
+          AppGap.v2xl,
           SocialButtons(label: l10n.orSignInWith),
-          AppGap.vXl,
+          AppGap.v3xl,
           const Spacer(),
           AuthSwitchRow(
             question: l10n.noAccount,
