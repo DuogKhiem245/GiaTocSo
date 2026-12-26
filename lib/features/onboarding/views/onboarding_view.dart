@@ -91,7 +91,7 @@ class _OnboardingViewState extends State<OnboardingView> {
               child: AppButton(
                 label: isLast ? l10n.start : l10n.next,
                 trailingIcon: isLast
-                    ? Icons.check_circle_outline
+                    ? null
                     : Icons.arrow_forward,
                 onPressed: isLast ? _finish : _next,
               ),

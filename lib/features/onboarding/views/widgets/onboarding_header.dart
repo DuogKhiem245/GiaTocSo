@@ -17,20 +17,16 @@ class OnboardingHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final muted = context.colorScheme.onSurfaceVariant;
     return SizedBox(
       height: 48,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Text(
-            '${index + 1} / $count',
-            style: context.textTheme.labelMedium!.copyWith(color: muted),
-          ),
+          Text('${index + 1} / $count', style: context.textTheme.labelMedium),
           if (onSkip != null)
             AppTextButton(
               label: context.l10n.skip,
-              color: muted,
+              color: context.textTheme.labelMedium!.color,
               onPressed: onSkip!,
             ),
         ],

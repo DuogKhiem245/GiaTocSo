@@ -1,6 +1,7 @@
 // Screen 01 – Splash.
 
 import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
 import 'package:gia_toc_so/core/theme/app_colors.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
@@ -21,7 +22,7 @@ class _SplashViewState extends State<SplashView> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(milliseconds: 1800), () {
+    Future.delayed(const Duration(milliseconds: 2800), () {
       if (mounted) context.pushAndClear(const OnboardingView());
     });
   }
@@ -29,9 +30,9 @@ class _SplashViewState extends State<SplashView> {
   @override
   Widget build(BuildContext context) {
     return AdaptiveScaffold(
-      backgroundColor: AppColors.primary,
+      backgroundColor: context.colorScheme.primary,
       body: ColoredBox(
-        color: AppColors.primary,
+        color: CupertinoTheme.of(context).primaryColor,
         child: Stack(
           fit: StackFit.expand,
           children: [

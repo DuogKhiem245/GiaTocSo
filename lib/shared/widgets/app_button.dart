@@ -35,14 +35,14 @@ class AppButton extends StatelessWidget {
       padding: EdgeInsets.zero,
       onPressed: loading ? null : onPressed,
       child: Container(
-        constraints: const BoxConstraints(minHeight: 48),
+        constraints: const BoxConstraints(minHeight: 52),
         padding: const EdgeInsets.symmetric(
           horizontal: AppSpacing.md,
           vertical: AppSpacing.sm,
         ),
         decoration: BoxDecoration(
-          color: outlined ? null : colors.primary,
-          borderRadius: AppRadius.mdAll,
+          color: context.colorScheme.primary,
+          borderRadius: AppRadius.lgAll,
           border: outlined ? Border.all(color: colors.primary) : null,
         ),
         child: Row(
@@ -58,13 +58,15 @@ class AppButton extends StatelessWidget {
               child: Text(
                 label,
                 textAlign: TextAlign.center,
-                style: context.textTheme.labelLarge!.copyWith(
-                  color: foreground,
-                ),
+                style: context.textTheme.labelLarge!.copyWith(color: foreground),
               ),
             ),
             if (trailingIcon != null)
-              Icon(trailingIcon, size: 20, color: foreground),
+              Icon(
+                trailingIcon,
+                size: 18,
+                color: context.textTheme.labelLarge!.color,
+              ),
           ],
         ),
       ),
