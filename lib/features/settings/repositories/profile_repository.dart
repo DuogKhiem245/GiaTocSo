@@ -16,7 +16,6 @@ class ProfileRepository {
     email: 'duongminhan@gmail.com',
     phone: '0901 234 567',
     avatar: AppAssets.avatar,
-    linkedMember: 'Dương Minh An · Đời 6 · Chi 1',
   );
 
   // TODO: gọi API lưu hồ sơ.

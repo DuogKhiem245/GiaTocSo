@@ -44,6 +44,27 @@ class LunarDate {
     return LunarDate(dayNumber - monthStart + 1, month, leap: leap);
   }
 
+  /// Đổi ngày âm sang dương (tháng thường, không tính tháng nhuận), trả về
+  /// null nếu năm đó không có ngày này.
+  static DateTime? toSolar(int day, int month, int year) {
+    var newYearFound = false;
+    // Tết rơi vào cuối tháng 1 đến cuối tháng 2, năm âm dài nhất 385 ngày.
+    for (var i = 0; i < 420; i++) {
+      final date = DateTime(year, 1, 20 + i);
+      final lunar = LunarDate.from(date);
+      final isNewYear = lunar.day == 1 && lunar.month == 1;
+      if (isNewYear && newYearFound) return null;
+      newYearFound = newYearFound || isNewYear;
+      if (newYearFound &&
+          lunar.day == day &&
+          lunar.month == month &&
+          !lunar.leap) {
+        return date;
+      }
+    }
+    return null;
+  }
+
   static const double _timeZone = 7;
   static const double _synodicMonth = 29.530588853;
 

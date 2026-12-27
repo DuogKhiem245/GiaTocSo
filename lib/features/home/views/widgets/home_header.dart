@@ -4,8 +4,10 @@ import 'package:gia_toc_so/core/extensions/context_extensions.dart';
 import 'package:gia_toc_so/core/theme/app_colors.dart';
 import 'package:gia_toc_so/core/theme/app_radius.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
+import 'package:gia_toc_so/features/clan/viewmodels/clans_view_model.dart';
+import 'package:gia_toc_so/features/notification/viewmodels/notifications_view_model.dart';
+import 'package:gia_toc_so/features/notification/views/notifications_view.dart';
 import 'package:gia_toc_so/features/settings/viewmodels/profile_view_model.dart';
-import 'package:gia_toc_so/shared/widgets/app_dialogs.dart';
 import 'package:gia_toc_so/shared/widgets/app_icon_button.dart';
 import 'package:gia_toc_so/shared/widgets/avatar_widget.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
@@ -19,6 +21,8 @@ class HomeHeader extends ConsumerWidget {
     final l10n = context.l10n;
     final text = context.textTheme;
     final profile = ref.watch(profileViewModelProvider);
+    final unread = ref.watch(unreadCountProvider);
+    final isAdmin = ref.watch(activeClanProvider)?.isAdmin ?? false;
     return Row(
       spacing: AppSpacing.md,
       children: [
@@ -38,7 +42,10 @@ class HomeHeader extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(l10n.greeting(l10n.roleAdmin), style: text.bodySmall),
+              Text(
+                l10n.greeting(isAdmin ? l10n.roleAdmin : l10n.roleMember),
+                style: text.bodySmall,
+              ),
               Text(profile.name, style: text.titleMedium),
             ],
           ),
@@ -49,9 +56,10 @@ class HomeHeader extends ConsumerWidget {
             AppIconButton(
               icon: Icons.notifications_none,
               label: l10n.notifications,
-              onPressed: () => showComingSoon(context),
+              onPressed: () => context.push(const NotificationsView()),
             ),
-            const Positioned(top: -2, right: -2, child: _UnreadBadge('3')),
+            if (unread > 0)
+              Positioned(top: -2, right: -2, child: _UnreadBadge('$unread')),
           ],
         ),
       ],

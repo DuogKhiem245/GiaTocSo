@@ -1,23 +1,27 @@
 import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
+import 'package:gia_toc_so/features/member/viewmodels/members_view_model.dart';
+import 'package:gia_toc_so/features/member/views/member_detail_view.dart';
+import 'package:gia_toc_so/features/member/views/widgets/member_labels.dart';
 import 'package:gia_toc_so/shared/widgets/app_card.dart';
-import 'package:gia_toc_so/shared/widgets/app_dialogs.dart';
 import 'package:gia_toc_so/shared/widgets/app_icon_box.dart';
 import 'package:gia_toc_so/shared/widgets/app_pressable.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
 
 /// Thành viên trong gia phả đã liên kết với tài khoản.
-class LinkedMemberCard extends StatelessWidget {
-  const LinkedMemberCard({super.key, required this.member});
-
-  final String member;
+class LinkedMemberCard extends ConsumerWidget {
+  const LinkedMemberCard({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final member = ref.watch(currentMemberProvider);
+    // Gia tộc đang mở chưa có hồ sơ của người dùng.
+    if (member == null) return const SizedBox.shrink();
     final text = context.textTheme;
     return AppPressable(
-      onPressed: () => showComingSoon(context),
+      onPressed: () => context.push(MemberDetailView(memberId: member.id)),
       child: AppCard(
         child: Row(
           spacing: AppSpacing.md,
@@ -28,7 +32,10 @@ class LinkedMemberCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(context.l10n.linkedMember, style: text.bodySmall),
-                  Text(member, style: text.labelLarge),
+                  Text(
+                    '${member.name} · ${member.place(context.l10n)}',
+                    style: text.labelLarge,
+                  ),
                 ],
               ),
             ),

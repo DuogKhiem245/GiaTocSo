@@ -27,3 +27,14 @@ final upcomingEventsProvider = Provider(
       if (event.start.daysLeft >= 0) event,
   ],
 );
+
+/// Lễ giỗ sắp tới của một người, tìm theo tên có trong tiêu đề sự kiện.
+final anniversaryProvider = Provider.family<FamilyEvent?, String>(
+  (ref, name) => ref
+      .watch(upcomingEventsProvider)
+      .where(
+        (event) =>
+            event.type == EventType.anniversary && event.title.contains(name),
+      )
+      .firstOrNull,
+);

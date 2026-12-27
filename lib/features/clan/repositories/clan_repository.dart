@@ -12,6 +12,7 @@ class ClanRepository {
     generations: 7,
     branches: 4,
     isAdmin: true,
+    code: 'DT-1842-TG',
   );
   static const _nguyen = Clan(
     id: 'nguyen',

@@ -10,7 +10,7 @@ class AppTabPage extends StatelessWidget {
   final List<Widget> children;
 
   /// Thanh tab nổi đè lên nội dung nên cần chừa thêm ở đáy.
-  static const double _tabBarHeight = 96;
+  static const double tabBarHeight = 96;
 
   @override
   Widget build(BuildContext context) => GestureDetector(
@@ -26,7 +26,7 @@ class AppTabPage extends StatelessWidget {
             physics: const AlwaysScrollableScrollPhysics(),
             padding: AppSpacing.pagePadding.copyWith(
               top: AppSpacing.sm,
-              bottom: MediaQuery.paddingOf(context).bottom + _tabBarHeight,
+              bottom: MediaQuery.paddingOf(context).bottom + tabBarHeight,
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,

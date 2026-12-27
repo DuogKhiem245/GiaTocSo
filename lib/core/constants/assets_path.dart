@@ -20,9 +20,13 @@ abstract final class AppAssets {
   static const String avatar = '$_images/samples/avatar.jpg';
   static const String memberMinh = '$_images/samples/member_minh.jpg';
   static const String memberHung = '$_images/samples/member_hung.jpg';
+  static const String memberHoa = '$_images/samples/member_hoa.jpg';
+  static const String memberLan = '$_images/samples/member_lan.jpg';
   static const String ancestralHouse = '$_images/samples/ancestral_house.jpg';
   static const String familyGathering = '$_images/samples/family_gathering.jpg';
   static const String oldGenealogy = '$_images/samples/old_genealogy.jpg';
   static const String banhTet = '$_images/samples/banh_tet.jpg';
+  static const String graveMinh = '$_images/samples/grave_minh.jpg';
+  static const String graveHoa = '$_images/samples/grave_hoa.jpg';
   static const String oldHouse = '$_images/samples/old_house.jpg';
 }

@@ -9,6 +9,9 @@ import 'package:gia_toc_so/features/clan/viewmodels/clans_view_model.dart';
 import 'package:gia_toc_so/features/clan/views/clan_select_view.dart';
 import 'package:gia_toc_so/features/clan/views/create_clan_view.dart';
 import 'package:gia_toc_so/features/clan/views/join_clan_view.dart';
+import 'package:gia_toc_so/features/clan_admin/views/clan_admin_view.dart';
+import 'package:gia_toc_so/features/family_tree/views/export_tree_view.dart';
+import 'package:gia_toc_so/features/notification/views/notifications_view.dart';
 import 'package:gia_toc_so/shared/widgets/app_dialogs.dart';
 import 'package:gia_toc_so/shared/widgets/app_icon_button.dart';
 import 'package:gia_toc_so/shared/widgets/app_list_group.dart';
@@ -60,7 +63,7 @@ class ProfileView extends ConsumerWidget {
           ],
         ),
         ProfileCard(profile: profile, clan: clan),
-        LinkedMemberCard(member: profile.linkedMember),
+        const LinkedMemberCard(),
         AppListGroup(
           title: l10n.myClan,
           children: [
@@ -95,20 +98,21 @@ class ProfileView extends ConsumerWidget {
         AppListGroup(
           title: l10n.management,
           children: [
-            AppListTile(
-              icon: Icons.admin_panel_settings_outlined,
-              label: l10n.manageClan,
-              onPressed: later,
-            ),
+            if (clan?.isAdmin ?? false)
+              AppListTile(
+                icon: Icons.admin_panel_settings_outlined,
+                label: l10n.manageClan,
+                onPressed: () => context.push(const ClanAdminView()),
+              ),
             AppListTile(
               icon: Icons.notifications_none,
               label: l10n.notifications,
-              onPressed: later,
+              onPressed: () => context.push(const NotificationsView()),
             ),
             AppListTile(
               icon: Icons.ios_share,
               label: l10n.exportTree,
-              onPressed: later,
+              onPressed: () => context.push(const ExportTreeView()),
             ),
           ],
         ),

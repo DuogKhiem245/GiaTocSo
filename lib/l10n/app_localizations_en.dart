@@ -1053,4 +1053,972 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pickSolarDate => 'Pick a solar date';
+
+  @override
+  String treeTitle(String clan) {
+    return '$clan family tree';
+  }
+
+  @override
+  String get searchMembers => 'Search members';
+
+  @override
+  String generationRange(int first, int last) {
+    return 'Generations $first – $last';
+  }
+
+  @override
+  String get allGenerations => 'All generations';
+
+  @override
+  String get allBranches => 'All branches';
+
+  @override
+  String branchValue(int number) {
+    return 'Branch $number';
+  }
+
+  @override
+  String treeRoot(String name) {
+    return 'Root: $name';
+  }
+
+  @override
+  String get chooseTreeRoot => 'Choose the tree root';
+
+  @override
+  String generationOrdinal(int number) {
+    return 'Generation $number';
+  }
+
+  @override
+  String generationBranch(int generation, int branch) {
+    return 'Generation $generation · Branch $branch';
+  }
+
+  @override
+  String wifeLabel(int number) {
+    return 'Wife · Generation $number';
+  }
+
+  @override
+  String husbandLabel(int number) {
+    return 'Husband · Generation $number';
+  }
+
+  @override
+  String youLabel(int number) {
+    return 'Generation $number · You';
+  }
+
+  @override
+  String get you => 'You';
+
+  @override
+  String get untilNow => 'present';
+
+  @override
+  String expandBranch(int count) {
+    return 'Expand branch ($count)';
+  }
+
+  @override
+  String get collapseBranch => 'Collapse branch';
+
+  @override
+  String get treeGestureHint => 'Pinch to zoom · Drag to move';
+
+  @override
+  String get zoomIn => 'Zoom in';
+
+  @override
+  String get zoomOut => 'Zoom out';
+
+  @override
+  String get centerTree => 'Center the tree';
+
+  @override
+  String get fullScreen => 'Full screen';
+
+  @override
+  String get emptyTreeTitle => 'The family tree is empty';
+
+  @override
+  String get emptyTreeBody =>
+      'Add the first person to start building the tree.';
+
+  @override
+  String get clanMembers => 'Clan members';
+
+  @override
+  String get memberSearchHint => 'Search by name…';
+
+  @override
+  String get memberNotFound => 'No matching members.';
+
+  @override
+  String get memberStatus => 'Status';
+
+  @override
+  String get living => 'Living';
+
+  @override
+  String get deceased => 'Deceased';
+
+  @override
+  String get groupBy => 'Group by';
+
+  @override
+  String get byGeneration => 'By generation';
+
+  @override
+  String get byBranch => 'By branch';
+
+  @override
+  String bornIn(String year) {
+    return 'Born $year';
+  }
+
+  @override
+  String get memberProfile => 'Member profile';
+
+  @override
+  String knownAs(String name) {
+    return 'Known as: $name';
+  }
+
+  @override
+  String get viewOnTree => 'View on tree';
+
+  @override
+  String get personalInfo => 'Personal information';
+
+  @override
+  String get birthDate => 'Date of birth';
+
+  @override
+  String get birthYear => 'Year of birth';
+
+  @override
+  String get deathYear => 'Year of death';
+
+  @override
+  String get homePlace => 'Hometown';
+
+  @override
+  String get residence => 'Current residence';
+
+  @override
+  String get occupation => 'Occupation';
+
+  @override
+  String get contactPrivate =>
+      'Private contact details are protected by the privacy settings.';
+
+  @override
+  String get biography => 'Biography';
+
+  @override
+  String get familyRelations => 'Family relations';
+
+  @override
+  String get noRelations => 'Not linked to anyone in the tree yet.';
+
+  @override
+  String get father => 'Father';
+
+  @override
+  String get mother => 'Mother';
+
+  @override
+  String get husband => 'Husband';
+
+  @override
+  String get wife => 'Wife';
+
+  @override
+  String get spouse => 'Spouse';
+
+  @override
+  String get siblings => 'Siblings';
+
+  @override
+  String get children => 'Children';
+
+  @override
+  String get relatedPhotos => 'Related photos & heirlooms';
+
+  @override
+  String get addMember => 'Add member';
+
+  @override
+  String get editMember => 'Edit member';
+
+  @override
+  String lastUpdated(String name, String date) {
+    return 'Last updated: $name · $date';
+  }
+
+  @override
+  String get portrait => 'Portrait';
+
+  @override
+  String get portraitHint =>
+      'Pick a clear portrait to show on the family tree.';
+
+  @override
+  String get uploadFromDevice => 'Upload from device';
+
+  @override
+  String get changePortrait => 'Change portrait';
+
+  @override
+  String get basicInfo => 'Basic information';
+
+  @override
+  String get memberName => 'Full name *';
+
+  @override
+  String get memberNameHint => 'E.g. Dương Hoàng Nam';
+
+  @override
+  String get nickname => 'Nickname';
+
+  @override
+  String get nicknameHint => 'E.g. Bé Bo';
+
+  @override
+  String get gender => 'Gender';
+
+  @override
+  String get male => 'Male';
+
+  @override
+  String get female => 'Female';
+
+  @override
+  String get birthDateHint => 'DD/MM/YYYY or just the year (e.g. 1995)';
+
+  @override
+  String get birthYearHint => 'E.g. 1995';
+
+  @override
+  String get birthYearOnly => 'Exact day/month unknown (year only)';
+
+  @override
+  String sameSolarDate(String date) {
+    return 'Solar date: $date';
+  }
+
+  @override
+  String sameLunarDate(String date) {
+    return 'Lunar date: $date';
+  }
+
+  @override
+  String get errorDate => 'Invalid date';
+
+  @override
+  String get errorDeathYear => 'Must be after the year of birth';
+
+  @override
+  String get branchAndRelations => 'Branch & relations';
+
+  @override
+  String get branch => 'Branch';
+
+  @override
+  String get generationSuggested => 'Generation (suggested)';
+
+  @override
+  String get chooseMember => 'Choose or find a member…';
+
+  @override
+  String get clearChoice => 'Clear selection';
+
+  @override
+  String get addOtherRelation => 'Add adoptive parents or another marriage';
+
+  @override
+  String get moreInfoAndPrivacy => 'More details & visibility';
+
+  @override
+  String get biographyHint =>
+      'A short note on life, education or contributions…';
+
+  @override
+  String get infoVisibility => 'Who can see this information';
+
+  @override
+  String get visibilityClan => 'All clan members';
+
+  @override
+  String get visibilityRelatives => 'Admins and close relatives only';
+
+  @override
+  String get saveChanges => 'Save changes';
+
+  @override
+  String get dangerZone => 'Danger zone';
+
+  @override
+  String get deleteMemberBody =>
+      'Deleting this member breaks the links between generations in the tree. Please think carefully.';
+
+  @override
+  String get deleteMember => 'Delete member';
+
+  @override
+  String deleteMemberTitle(String name) {
+    return 'Delete $name?';
+  }
+
+  @override
+  String get deleteMemberWarning => 'This cannot be undone.';
+
+  @override
+  String get memberA => 'Member A';
+
+  @override
+  String get memberAYou => 'Member A (you by default)';
+
+  @override
+  String get memberB => 'Member B';
+
+  @override
+  String get swapMembers => 'Swap the two members';
+
+  @override
+  String get findKinship => 'Find relationship';
+
+  @override
+  String get chooseTwoMembers => 'Please choose both members';
+
+  @override
+  String youCall(String name) {
+    return 'You call $name';
+  }
+
+  @override
+  String memberCalls(String a, String b) {
+    return '$a calls $b';
+  }
+
+  @override
+  String kinshipOwn(String a, String b, String term) {
+    return '$b is $term of $a.';
+  }
+
+  @override
+  String kinshipViaFather(
+    String a,
+    String b,
+    String term,
+    String parent,
+    int generation,
+    int branch,
+  ) {
+    return '$b is $term of $a’s father ($parent), Generation $generation · Branch $branch.';
+  }
+
+  @override
+  String kinshipViaMother(
+    String a,
+    String b,
+    String term,
+    String parent,
+    int generation,
+    int branch,
+  ) {
+    return '$b is $term of $a’s mother ($parent), Generation $generation · Branch $branch.';
+  }
+
+  @override
+  String get youInSentence => 'you';
+
+  @override
+  String get reverseWay => 'The other way round';
+
+  @override
+  String callsYou(String term) {
+    return 'Calls you $term';
+  }
+
+  @override
+  String callsOther(String name, String term) {
+    return 'Calls $name $term';
+  }
+
+  @override
+  String get relationPath => 'Relationship path';
+
+  @override
+  String get viewOnFamilyTree => 'View on the family tree';
+
+  @override
+  String get kinshipUnknown => 'Not enough data to tell the relationship';
+
+  @override
+  String get kinshipUnknownBody =>
+      'These two members are not linked through parents to a shared ancestor in the tree. In-law relationships are not supported yet.';
+
+  @override
+  String get clanChronicle => 'Clan chronicle';
+
+  @override
+  String get clanOrigins => 'Clan origins';
+
+  @override
+  String get founder => 'Founding ancestor';
+
+  @override
+  String get foundedIn => 'Founded';
+
+  @override
+  String foundedValue(String year, int generations) {
+    return '$year ($generations generations)';
+  }
+
+  @override
+  String get historicMilestones => 'Historic milestones';
+
+  @override
+  String get noMilestones => 'No milestones yet.';
+
+  @override
+  String get familyPrecepts => 'Traditions & family precepts';
+
+  @override
+  String get historicDocuments => 'Related historical documents';
+
+  @override
+  String get addMilestone => 'Add a milestone';
+
+  @override
+  String get milestoneYear => 'Year *';
+
+  @override
+  String get milestoneYearHint => 'E.g. 1975';
+
+  @override
+  String get milestoneTitle => 'Title *';
+
+  @override
+  String get milestoneTitleHint => 'E.g. Ancestral hall restored';
+
+  @override
+  String get milestoneBody => 'Description';
+
+  @override
+  String get saveMilestone => 'Save milestone';
+
+  @override
+  String get editHall => 'Edit ancestral hall';
+
+  @override
+  String clanHall(String clan) {
+    return 'ANCESTRAL HALL OF $clan';
+  }
+
+  @override
+  String get hallDirections => 'Directions to the hall';
+
+  @override
+  String get hallHistory => 'History & caretaker';
+
+  @override
+  String get caretaker => 'Caretaker';
+
+  @override
+  String get ritualSchedule => 'Ceremony schedule';
+
+  @override
+  String get visitorRules => 'Visitor guidelines';
+
+  @override
+  String get hallPhotos => 'Photos of the hall';
+
+  @override
+  String get noHallTitle => 'No ancestral hall yet';
+
+  @override
+  String get noHallBody =>
+      'Admins can add the address, ceremony schedule and caretaker.';
+
+  @override
+  String get ancestralGraves => 'Ancestral graves';
+
+  @override
+  String get addGrave => 'Add a grave';
+
+  @override
+  String get graveSearchHint => 'Search by name…';
+
+  @override
+  String get allPlaces => 'All places';
+
+  @override
+  String get noGraveFound => 'No matching graves.';
+
+  @override
+  String get noGravesTitle => 'No graves yet';
+
+  @override
+  String get noGravesBody =>
+      'Admins can add burial places and directions so relatives can visit easily.';
+
+  @override
+  String get graveMapTitle => 'Map of graves';
+
+  @override
+  String graveMapBody(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count graves marked',
+      one: '1 grave marked',
+    );
+    return '$_temp0. A detailed map is coming later.';
+  }
+
+  @override
+  String elder(String name) {
+    return '$name';
+  }
+
+  @override
+  String get viewDetail => 'View details';
+
+  @override
+  String get graveDetail => 'Grave details';
+
+  @override
+  String get editGrave => 'Edit grave';
+
+  @override
+  String get locationAndDirections => 'Location & directions';
+
+  @override
+  String get coordinates => 'Coordinates';
+
+  @override
+  String get directions => 'Directions';
+
+  @override
+  String get epitaphAndCare => 'Epitaph & care';
+
+  @override
+  String get buriedOn => 'Buried on';
+
+  @override
+  String get yearlyAnniversary => 'Yearly anniversary';
+
+  @override
+  String get lastRepair => 'Last restored';
+
+  @override
+  String careNote(String note) {
+    return 'Care notes: $note';
+  }
+
+  @override
+  String get treeProfile => 'Family profile';
+
+  @override
+  String get memorialSpace => 'Memorial space';
+
+  @override
+  String get chooseMemorialPerson => 'Choose a person';
+
+  @override
+  String get noMemorialTitle => 'No one to remember yet';
+
+  @override
+  String get noMemorialBody => 'Members marked as deceased will appear here.';
+
+  @override
+  String get foreverInMemory => 'Forever in our family’s memory';
+
+  @override
+  String nextAnniversaryNote(String date, String left) {
+    return 'Next anniversary: $date · $left';
+  }
+
+  @override
+  String get bioAndContributions => 'Life & contributions';
+
+  @override
+  String get memoryPhotos => 'Photos to remember';
+
+  @override
+  String get familyTributes => 'Tributes from the family';
+
+  @override
+  String get writeTribute => 'Write a tribute';
+
+  @override
+  String get tributeLabel => 'Tribute';
+
+  @override
+  String tributeHint(String name) {
+    return 'Write a few words to $name…';
+  }
+
+  @override
+  String get send => 'Send';
+
+  @override
+  String get noTributes => 'No tributes yet.';
+
+  @override
+  String get markAllRead => 'Mark all as read';
+
+  @override
+  String unreadCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Unread ($count)',
+      zero: 'Unread',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get filterEvents => 'Events';
+
+  @override
+  String get filterClan => 'Clan';
+
+  @override
+  String get yesterday => 'Yesterday';
+
+  @override
+  String get earlier => 'Earlier';
+
+  @override
+  String minutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count min ago',
+      zero: 'Just now',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String hoursAgo(int count) {
+    return '$count h ago';
+  }
+
+  @override
+  String get read => 'Read';
+
+  @override
+  String get joinRequest => 'Join request';
+
+  @override
+  String get approve => 'Approve';
+
+  @override
+  String get reject => 'Decline';
+
+  @override
+  String get noNotificationsTitle => 'No new notifications';
+
+  @override
+  String get noNotificationsBody =>
+      'Reminders of anniversaries, birthdays and clan activity will appear here.';
+
+  @override
+  String get viewAllNotifications => 'View all notifications';
+
+  @override
+  String get confirm => 'Confirm';
+
+  @override
+  String clanCode(String code) {
+    return 'Clan ID: $code';
+  }
+
+  @override
+  String get editClanInfo => 'Edit clan information';
+
+  @override
+  String get accounts => 'Accounts';
+
+  @override
+  String get pendingApproval => 'Pending';
+
+  @override
+  String get adminFunctions => 'Administration';
+
+  @override
+  String get manageMembers => 'Manage family members';
+
+  @override
+  String get manageBranches => 'Manage branches';
+
+  @override
+  String branchCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count branches',
+      one: '1 branch',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String branchLeader(String name) {
+    return 'Head: $name';
+  }
+
+  @override
+  String get manageAccounts => 'Accounts and permissions';
+
+  @override
+  String get joinRequests => 'Join requests';
+
+  @override
+  String pendingCount(int count) {
+    return '$count pending';
+  }
+
+  @override
+  String get inviteMembers => 'Invite members';
+
+  @override
+  String get editHistory => 'Edit history';
+
+  @override
+  String get noEdits => 'No edits yet.';
+
+  @override
+  String get exportData => 'Export family data';
+
+  @override
+  String get clanPrivacy => 'Clan privacy';
+
+  @override
+  String get requireApproval => 'Admins must approve new members';
+
+  @override
+  String get hidePhone => 'Hide phone numbers of living members';
+
+  @override
+  String get transferAdmin => 'Transfer administration';
+
+  @override
+  String get transferAdminBody =>
+      'Hand administration over to another clan member.';
+
+  @override
+  String get chooseReceiver => 'Choose the new admin';
+
+  @override
+  String get noReceiver => 'No other accounts to transfer to';
+
+  @override
+  String get transferConfirmTitle => 'Transfer administration?';
+
+  @override
+  String transferConfirmBody(String name) {
+    return 'After transferring to $name, you become a regular member and cannot undo this yourself.';
+  }
+
+  @override
+  String get sensitiveArea => 'Sensitive actions';
+
+  @override
+  String get leaveClan => 'Leave clan';
+
+  @override
+  String leaveClanTitle(String name) {
+    return 'Leave $name?';
+  }
+
+  @override
+  String get leaveClanBody =>
+      'You will lose access to this family tree until you are invited again.';
+
+  @override
+  String get deleteClan => 'Delete clan permanently';
+
+  @override
+  String deleteClanTitle(String name) {
+    return 'Permanently delete $name?';
+  }
+
+  @override
+  String get deleteClanBody =>
+      'The whole tree, heirlooms and events will be deleted for every member. This cannot be undone.';
+
+  @override
+  String get accountsTitle => 'Members and permissions';
+
+  @override
+  String get accountSearchHint => 'Search accounts…';
+
+  @override
+  String activeAccounts(int count) {
+    return 'Active ($count)';
+  }
+
+  @override
+  String pendingAccounts(int count) {
+    return 'Pending ($count)';
+  }
+
+  @override
+  String get accountNotFound => 'No matching accounts.';
+
+  @override
+  String get noPendingAccounts => 'No pending requests.';
+
+  @override
+  String get roleLeader => 'Clan leader';
+
+  @override
+  String get roleLeaderBody =>
+      'View, add, edit, delete, invite members and manage permissions';
+
+  @override
+  String get roleAdminBody => 'View, add, edit, delete and invite members';
+
+  @override
+  String get roleMemberBody => 'View the tree, heirlooms and events';
+
+  @override
+  String get accountActive => 'Active';
+
+  @override
+  String linkedTo(String name) {
+    return 'Family profile: $name';
+  }
+
+  @override
+  String get notLinked => 'Not linked to a family profile';
+
+  @override
+  String get link => 'Link';
+
+  @override
+  String get linkProfile => 'Link a family profile';
+
+  @override
+  String get changeRole => 'Change role';
+
+  @override
+  String get updateRole => 'Update role';
+
+  @override
+  String get changeRoleTitle => 'Change this role?';
+
+  @override
+  String get changeRoleBody =>
+      'This directly affects who can edit the family tree and approve members.';
+
+  @override
+  String get scanToJoin => 'Scan to request to join the family tree';
+
+  @override
+  String validUntil(String date, int days) {
+    return 'Valid until $date ($days days left)';
+  }
+
+  @override
+  String get copyCode => 'Copy invite code';
+
+  @override
+  String get copied => 'Copied';
+
+  @override
+  String get shareLink => 'Share link';
+
+  @override
+  String get saveQr => 'Save QR code';
+
+  @override
+  String get approvalNote =>
+      'New members who join by code or QR must be approved by an admin before they can see the family tree.';
+
+  @override
+  String get manageInvite => 'Manage invite code';
+
+  @override
+  String get regenerateCode => 'New code';
+
+  @override
+  String get revokeCode => 'Revoke code';
+
+  @override
+  String get regenerateTitle => 'Create a new code?';
+
+  @override
+  String get revokeTitle => 'Revoke this code?';
+
+  @override
+  String get oldCodeInvalid => 'The old code will stop working.';
+
+  @override
+  String get codeRevokedTitle => 'Invite code revoked';
+
+  @override
+  String get codeRevokedBody =>
+      'Create a new code when you want to invite more members.';
+
+  @override
+  String get layoutPreview => 'Layout preview';
+
+  @override
+  String get exportFormat => 'File format';
+
+  @override
+  String get exportScope => 'Scope';
+
+  @override
+  String get paperSize => 'Paper size';
+
+  @override
+  String get paperOrientation => 'Orientation';
+
+  @override
+  String get paperPortrait => 'Portrait';
+
+  @override
+  String get paperLandscape => 'Landscape';
+
+  @override
+  String get exportStyle => 'Style';
+
+  @override
+  String get styleTraditional => 'Traditional';
+
+  @override
+  String get styleMinimal => 'Minimal';
+
+  @override
+  String get exportPhotos => 'Show portraits';
+
+  @override
+  String get exportYears => 'Show birth and death years';
+
+  @override
+  String get exportHidePrivate => 'Hide private details of living people';
+
+  @override
+  String exportHeading(String clan) {
+    return '$clan FAMILY TREE';
+  }
+
+  @override
+  String exportFileName(String clan, String year) {
+    return '$clan family tree $year';
+  }
+
+  @override
+  String get preview => 'Preview';
 }

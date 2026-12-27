@@ -8,6 +8,7 @@ class Clan {
     this.generations = 1,
     this.branches = 1,
     this.isAdmin = false,
+    this.code = '',
   });
 
   final String id;
@@ -21,4 +22,18 @@ class Clan {
 
   /// Người dùng là quản trị viên của gia tộc này.
   final bool isAdmin;
+
+  /// Mã gia tộc, ví dụ "DT-1842-TG".
+  final String code;
+
+  Clan copyWith({String? name, String? hometown, bool? isAdmin}) => Clan(
+    id: id,
+    name: name ?? this.name,
+    hometown: hometown ?? this.hometown,
+    memberCount: memberCount,
+    generations: generations,
+    branches: branches,
+    isAdmin: isAdmin ?? this.isAdmin,
+    code: code,
+  );
 }

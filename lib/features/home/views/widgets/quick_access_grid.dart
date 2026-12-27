@@ -2,7 +2,13 @@ import 'package:flutter/widgets.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
 import 'package:gia_toc_so/core/theme/app_radius.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
-import 'package:gia_toc_so/shared/widgets/app_dialogs.dart';
+import 'package:gia_toc_so/features/family_tree/views/export_tree_view.dart';
+import 'package:gia_toc_so/features/heritage/views/ancestral_hall_view.dart';
+import 'package:gia_toc_so/features/heritage/views/graves_view.dart';
+import 'package:gia_toc_so/features/heritage/views/history_view.dart';
+import 'package:gia_toc_so/features/heritage/views/memorial_view.dart';
+import 'package:gia_toc_so/features/member/views/kinship_view.dart';
+import 'package:gia_toc_so/features/member/views/members_view.dart';
 import 'package:gia_toc_so/shared/widgets/app_icon_box.dart';
 import 'package:gia_toc_so/shared/widgets/app_pressable.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
@@ -16,21 +22,50 @@ class QuickAccessGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
-    void later() => showComingSoon(context);
+    VoidCallback open(Widget page) =>
+        () => context.push(page);
     return Column(
       spacing: AppSpacing.sm,
       children: [
         _row([
           _Shortcut(Icons.account_tree_outlined, l10n.shortcutTree, onOpenTree),
-          _Shortcut(Icons.group_outlined, l10n.roleMember, later),
-          _Shortcut(Icons.diversity_3, l10n.shortcutKinship, later),
-          _Shortcut(Icons.history_edu, l10n.shortcutHistory, later),
+          _Shortcut(
+            Icons.group_outlined,
+            l10n.roleMember,
+            open(const MembersView()),
+          ),
+          _Shortcut(
+            Icons.diversity_3,
+            l10n.shortcutKinship,
+            open(const KinshipView()),
+          ),
+          _Shortcut(
+            Icons.history_edu,
+            l10n.shortcutHistory,
+            open(const HistoryView()),
+          ),
         ]),
         _row([
-          _Shortcut(Icons.account_balance, l10n.shortcutTemple, later),
-          _Shortcut(Icons.landscape_outlined, l10n.shortcutGraves, later),
-          _Shortcut(Icons.spa_outlined, l10n.shortcutMemorial, later),
-          _Shortcut(Icons.ios_share, l10n.exportTree, later),
+          _Shortcut(
+            Icons.account_balance,
+            l10n.shortcutTemple,
+            open(const AncestralHallView()),
+          ),
+          _Shortcut(
+            Icons.landscape_outlined,
+            l10n.shortcutGraves,
+            open(const GravesView()),
+          ),
+          _Shortcut(
+            Icons.spa_outlined,
+            l10n.shortcutMemorial,
+            open(const MemorialView()),
+          ),
+          _Shortcut(
+            Icons.ios_share,
+            l10n.exportTree,
+            open(const ExportTreeView()),
+          ),
         ]),
       ],
     );

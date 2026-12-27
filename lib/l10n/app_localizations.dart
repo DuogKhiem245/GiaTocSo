@@ -1978,6 +1978,1664 @@ abstract class AppLocalizations {
   /// In vi, this message translates to:
   /// **'Chọn ngày dương lịch'**
   String get pickSolarDate;
+
+  /// No description provided for @treeTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cây gia phả {clan}'**
+  String treeTitle(String clan);
+
+  /// No description provided for @searchMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tìm kiếm thành viên'**
+  String get searchMembers;
+
+  /// No description provided for @generationRange.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đời {first} – {last}'**
+  String generationRange(int first, int last);
+
+  /// No description provided for @allGenerations.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tất cả đời'**
+  String get allGenerations;
+
+  /// No description provided for @allBranches.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tất cả chi'**
+  String get allBranches;
+
+  /// No description provided for @branchValue.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chi {number}'**
+  String branchValue(int number);
+
+  /// No description provided for @treeRoot.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gốc: {name}'**
+  String treeRoot(String name);
+
+  /// No description provided for @chooseTreeRoot.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn người làm gốc'**
+  String get chooseTreeRoot;
+
+  /// No description provided for @generationOrdinal.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đời thứ {number}'**
+  String generationOrdinal(int number);
+
+  /// No description provided for @generationBranch.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đời thứ {generation} · Chi {branch}'**
+  String generationBranch(int generation, int branch);
+
+  /// No description provided for @wifeLabel.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phu nhân · Đời {number}'**
+  String wifeLabel(int number);
+
+  /// No description provided for @husbandLabel.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phu quân · Đời {number}'**
+  String husbandLabel(int number);
+
+  /// No description provided for @youLabel.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đời thứ {number} · Bạn'**
+  String youLabel(int number);
+
+  /// No description provided for @you.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn'**
+  String get you;
+
+  /// No description provided for @untilNow.
+  ///
+  /// In vi, this message translates to:
+  /// **'nay'**
+  String get untilNow;
+
+  /// No description provided for @expandBranch.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mở rộng nhánh ({count})'**
+  String expandBranch(int count);
+
+  /// No description provided for @collapseBranch.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thu gọn nhánh'**
+  String get collapseBranch;
+
+  /// No description provided for @treeGestureHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chụm để thu phóng · Kéo để di chuyển'**
+  String get treeGestureHint;
+
+  /// No description provided for @zoomIn.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phóng to'**
+  String get zoomIn;
+
+  /// No description provided for @zoomOut.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thu nhỏ'**
+  String get zoomOut;
+
+  /// No description provided for @centerTree.
+  ///
+  /// In vi, this message translates to:
+  /// **'Căn giữa cây gia phả'**
+  String get centerTree;
+
+  /// No description provided for @fullScreen.
+  ///
+  /// In vi, this message translates to:
+  /// **'Toàn màn hình'**
+  String get fullScreen;
+
+  /// No description provided for @emptyTreeTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cây gia phả chưa có ai'**
+  String get emptyTreeTitle;
+
+  /// No description provided for @emptyTreeBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hãy thêm người đầu tiên để bắt đầu dựng gia phả.'**
+  String get emptyTreeBody;
+
+  /// No description provided for @clanMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên gia tộc'**
+  String get clanMembers;
+
+  /// No description provided for @memberSearchHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tìm kiếm theo họ tên…'**
+  String get memberSearchHint;
+
+  /// No description provided for @memberNotFound.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tìm thấy thành viên phù hợp.'**
+  String get memberNotFound;
+
+  /// No description provided for @memberStatus.
+  ///
+  /// In vi, this message translates to:
+  /// **'Trạng thái'**
+  String get memberStatus;
+
+  /// No description provided for @living.
+  ///
+  /// In vi, this message translates to:
+  /// **'Còn sống'**
+  String get living;
+
+  /// No description provided for @deceased.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã khuất'**
+  String get deceased;
+
+  /// No description provided for @groupBy.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nhóm theo'**
+  String get groupBy;
+
+  /// No description provided for @byGeneration.
+  ///
+  /// In vi, this message translates to:
+  /// **'Theo thế hệ'**
+  String get byGeneration;
+
+  /// No description provided for @byBranch.
+  ///
+  /// In vi, this message translates to:
+  /// **'Theo chi họ'**
+  String get byBranch;
+
+  /// No description provided for @bornIn.
+  ///
+  /// In vi, this message translates to:
+  /// **'Sinh {year}'**
+  String bornIn(String year);
+
+  /// No description provided for @memberProfile.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hồ sơ thành viên'**
+  String get memberProfile;
+
+  /// No description provided for @knownAs.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tên thường gọi: {name}'**
+  String knownAs(String name);
+
+  /// No description provided for @viewOnTree.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem trên gia phả'**
+  String get viewOnTree;
+
+  /// No description provided for @personalInfo.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin cá nhân'**
+  String get personalInfo;
+
+  /// No description provided for @birthDate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngày sinh'**
+  String get birthDate;
+
+  /// No description provided for @birthYear.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm sinh'**
+  String get birthYear;
+
+  /// No description provided for @deathYear.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm mất'**
+  String get deathYear;
+
+  /// No description provided for @homePlace.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quê quán'**
+  String get homePlace;
+
+  /// No description provided for @residence.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nơi ở hiện nay'**
+  String get residence;
+
+  /// No description provided for @occupation.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nghề nghiệp'**
+  String get occupation;
+
+  /// No description provided for @contactPrivate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin liên hệ riêng tư được bảo vệ theo cài đặt quyền riêng tư.'**
+  String get contactPrivate;
+
+  /// No description provided for @biography.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tiểu sử'**
+  String get biography;
+
+  /// No description provided for @familyRelations.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quan hệ gia đình'**
+  String get familyRelations;
+
+  /// No description provided for @noRelations.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa liên kết với ai trong gia phả.'**
+  String get noRelations;
+
+  /// No description provided for @father.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cha'**
+  String get father;
+
+  /// No description provided for @mother.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mẹ'**
+  String get mother;
+
+  /// No description provided for @husband.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chồng'**
+  String get husband;
+
+  /// No description provided for @wife.
+  ///
+  /// In vi, this message translates to:
+  /// **'Vợ'**
+  String get wife;
+
+  /// No description provided for @spouse.
+  ///
+  /// In vi, this message translates to:
+  /// **'Vợ / Chồng'**
+  String get spouse;
+
+  /// No description provided for @siblings.
+  ///
+  /// In vi, this message translates to:
+  /// **'Anh chị em'**
+  String get siblings;
+
+  /// No description provided for @children.
+  ///
+  /// In vi, this message translates to:
+  /// **'Con cái'**
+  String get children;
+
+  /// No description provided for @relatedPhotos.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hình ảnh & kỷ vật liên quan'**
+  String get relatedPhotos;
+
+  /// No description provided for @addMember.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thêm thành viên'**
+  String get addMember;
+
+  /// No description provided for @editMember.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉnh sửa thành viên'**
+  String get editMember;
+
+  /// No description provided for @lastUpdated.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cập nhật gần nhất: {name} · {date}'**
+  String lastUpdated(String name, String date);
+
+  /// No description provided for @portrait.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ảnh đại diện'**
+  String get portrait;
+
+  /// No description provided for @portraitHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn chân dung rõ nét để hiển thị trên cây gia phả.'**
+  String get portraitHint;
+
+  /// No description provided for @uploadFromDevice.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tải ảnh từ thiết bị'**
+  String get uploadFromDevice;
+
+  /// No description provided for @changePortrait.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thay đổi ảnh đại diện'**
+  String get changePortrait;
+
+  /// No description provided for @basicInfo.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin cơ bản'**
+  String get basicInfo;
+
+  /// No description provided for @memberName.
+  ///
+  /// In vi, this message translates to:
+  /// **'Họ và tên *'**
+  String get memberName;
+
+  /// No description provided for @memberNameHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ví dụ: Dương Hoàng Nam'**
+  String get memberNameHint;
+
+  /// No description provided for @nickname.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tên thường gọi'**
+  String get nickname;
+
+  /// No description provided for @nicknameHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ví dụ: Bé Bo'**
+  String get nicknameHint;
+
+  /// No description provided for @gender.
+  ///
+  /// In vi, this message translates to:
+  /// **'Giới tính'**
+  String get gender;
+
+  /// No description provided for @male.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nam'**
+  String get male;
+
+  /// No description provided for @female.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nữ'**
+  String get female;
+
+  /// No description provided for @birthDateHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'DD/MM/YYYY hoặc chỉ năm (VD: 1995)'**
+  String get birthDateHint;
+
+  /// No description provided for @birthYearHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ví dụ: 1995'**
+  String get birthYearHint;
+
+  /// No description provided for @birthYearOnly.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa rõ ngày/tháng chính xác (chỉ nhập năm)'**
+  String get birthYearOnly;
+
+  /// No description provided for @sameSolarDate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Dương lịch: {date}'**
+  String sameSolarDate(String date);
+
+  /// No description provided for @sameLunarDate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Âm lịch: {date}'**
+  String sameLunarDate(String date);
+
+  /// No description provided for @errorDate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngày chưa hợp lệ'**
+  String get errorDate;
+
+  /// No description provided for @errorDeathYear.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm mất phải sau năm sinh'**
+  String get errorDeathYear;
+
+  /// No description provided for @branchAndRelations.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chi họ & Quan hệ gia phả'**
+  String get branchAndRelations;
+
+  /// No description provided for @branch.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chi họ'**
+  String get branch;
+
+  /// No description provided for @generationSuggested.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thế hệ (Gợi ý)'**
+  String get generationSuggested;
+
+  /// No description provided for @chooseMember.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn hoặc tìm thành viên…'**
+  String get chooseMember;
+
+  /// No description provided for @clearChoice.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bỏ chọn'**
+  String get clearChoice;
+
+  /// No description provided for @addOtherRelation.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thêm cha mẹ nuôi hoặc cuộc hôn nhân khác'**
+  String get addOtherRelation;
+
+  /// No description provided for @moreInfoAndPrivacy.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin thêm & Quyền hiển thị'**
+  String get moreInfoAndPrivacy;
+
+  /// No description provided for @biographyHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ghi chép ngắn về cuộc đời, học vấn hoặc đóng góp…'**
+  String get biographyHint;
+
+  /// No description provided for @infoVisibility.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quyền hiển thị thông tin'**
+  String get infoVisibility;
+
+  /// No description provided for @visibilityClan.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tất cả thành viên trong gia tộc'**
+  String get visibilityClan;
+
+  /// No description provided for @visibilityRelatives.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉ quản trị viên và người thân trực tiếp'**
+  String get visibilityRelatives;
+
+  /// No description provided for @saveChanges.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lưu thay đổi'**
+  String get saveChanges;
+
+  /// No description provided for @dangerZone.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thao tác nguy hiểm'**
+  String get dangerZone;
+
+  /// No description provided for @deleteMemberBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa thành viên sẽ làm gián đoạn liên kết giữa các đời trên cây gia phả. Hãy cân nhắc kỹ trước khi thực hiện.'**
+  String get deleteMemberBody;
+
+  /// No description provided for @deleteMember.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa thành viên'**
+  String get deleteMember;
+
+  /// No description provided for @deleteMemberTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác nhận xóa {name}?'**
+  String deleteMemberTitle(String name);
+
+  /// No description provided for @deleteMemberWarning.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thao tác này không thể hoàn tác.'**
+  String get deleteMemberWarning;
+
+  /// No description provided for @memberA.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên A'**
+  String get memberA;
+
+  /// No description provided for @memberAYou.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên A (Mặc định là bạn)'**
+  String get memberAYou;
+
+  /// No description provided for @memberB.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên B'**
+  String get memberB;
+
+  /// No description provided for @swapMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hoán đổi hai thành viên'**
+  String get swapMembers;
+
+  /// No description provided for @findKinship.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tra cứu quan hệ'**
+  String get findKinship;
+
+  /// No description provided for @chooseTwoMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Vui lòng chọn đủ hai thành viên'**
+  String get chooseTwoMembers;
+
+  /// No description provided for @youCall.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn gọi {name} là'**
+  String youCall(String name);
+
+  /// No description provided for @memberCalls.
+  ///
+  /// In vi, this message translates to:
+  /// **'{a} gọi {b} là'**
+  String memberCalls(String a, String b);
+
+  /// No description provided for @kinshipOwn.
+  ///
+  /// In vi, this message translates to:
+  /// **'{b} là {term} của {a}.'**
+  String kinshipOwn(String a, String b, String term);
+
+  /// No description provided for @kinshipViaFather.
+  ///
+  /// In vi, this message translates to:
+  /// **'{b} là {term} của cha {a} ({parent}), thuộc Đời thứ {generation} · Chi {branch}.'**
+  String kinshipViaFather(
+    String a,
+    String b,
+    String term,
+    String parent,
+    int generation,
+    int branch,
+  );
+
+  /// No description provided for @kinshipViaMother.
+  ///
+  /// In vi, this message translates to:
+  /// **'{b} là {term} của mẹ {a} ({parent}), thuộc Đời thứ {generation} · Chi {branch}.'**
+  String kinshipViaMother(
+    String a,
+    String b,
+    String term,
+    String parent,
+    int generation,
+    int branch,
+  );
+
+  /// No description provided for @youInSentence.
+  ///
+  /// In vi, this message translates to:
+  /// **'bạn'**
+  String get youInSentence;
+
+  /// No description provided for @reverseWay.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chiều ngược lại'**
+  String get reverseWay;
+
+  /// No description provided for @callsYou.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gọi bạn là {term}'**
+  String callsYou(String term);
+
+  /// No description provided for @callsOther.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gọi {name} là {term}'**
+  String callsOther(String name, String term);
+
+  /// No description provided for @relationPath.
+  ///
+  /// In vi, this message translates to:
+  /// **'Sơ đồ đường dẫn quan hệ'**
+  String get relationPath;
+
+  /// No description provided for @viewOnFamilyTree.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem trên cây gia phả'**
+  String get viewOnFamilyTree;
+
+  /// No description provided for @kinshipUnknown.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa đủ dữ liệu xác định vai vế'**
+  String get kinshipUnknown;
+
+  /// No description provided for @kinshipUnknownBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hai thành viên chưa có liên kết cha mẹ tới một tổ tiên chung trong cây gia phả. App cũng chưa tính được họ hàng bên thông gia.'**
+  String get kinshipUnknownBody;
+
+  /// No description provided for @clanChronicle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Biên niên sử dòng họ'**
+  String get clanChronicle;
+
+  /// No description provided for @clanOrigins.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nguồn gốc gia tộc'**
+  String get clanOrigins;
+
+  /// No description provided for @founder.
+  ///
+  /// In vi, this message translates to:
+  /// **'Vị Thủy tổ'**
+  String get founder;
+
+  /// No description provided for @foundedIn.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm hình thành'**
+  String get foundedIn;
+
+  /// No description provided for @foundedValue.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm {year} ({generations} đời)'**
+  String foundedValue(String year, int generations);
+
+  /// No description provided for @historicMilestones.
+  ///
+  /// In vi, this message translates to:
+  /// **'Các cột mốc lịch sử'**
+  String get historicMilestones;
+
+  /// No description provided for @noMilestones.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có cột mốc nào.'**
+  String get noMilestones;
+
+  /// No description provided for @familyPrecepts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Truyền thống & Gia huấn'**
+  String get familyPrecepts;
+
+  /// No description provided for @historicDocuments.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tài liệu lịch sử liên quan'**
+  String get historicDocuments;
+
+  /// No description provided for @addMilestone.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thêm cột mốc lịch sử'**
+  String get addMilestone;
+
+  /// No description provided for @milestoneYear.
+  ///
+  /// In vi, this message translates to:
+  /// **'Năm *'**
+  String get milestoneYear;
+
+  /// No description provided for @milestoneYearHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ví dụ: 1975'**
+  String get milestoneYearHint;
+
+  /// No description provided for @milestoneTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tiêu đề *'**
+  String get milestoneTitle;
+
+  /// No description provided for @milestoneTitleHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ví dụ: Trùng tu nhà thờ tổ'**
+  String get milestoneTitleHint;
+
+  /// No description provided for @milestoneBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mô tả'**
+  String get milestoneBody;
+
+  /// No description provided for @saveMilestone.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lưu cột mốc'**
+  String get saveMilestone;
+
+  /// No description provided for @editHall.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉnh sửa thông tin nhà thờ tổ'**
+  String get editHall;
+
+  /// No description provided for @clanHall.
+  ///
+  /// In vi, this message translates to:
+  /// **'TỪ ĐƯỜNG {clan}'**
+  String clanHall(String clan);
+
+  /// No description provided for @hallDirections.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉ đường đến nhà thờ tổ'**
+  String get hallDirections;
+
+  /// No description provided for @hallHistory.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lịch sử xây dựng & Phụ trách'**
+  String get hallHistory;
+
+  /// No description provided for @caretaker.
+  ///
+  /// In vi, this message translates to:
+  /// **'Người trông nom & phụ trách'**
+  String get caretaker;
+
+  /// No description provided for @ritualSchedule.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lịch cúng lễ & Giỗ tổ'**
+  String get ritualSchedule;
+
+  /// No description provided for @visitorRules.
+  ///
+  /// In vi, this message translates to:
+  /// **'Nội quy & Lưu ý khi đến thăm'**
+  String get visitorRules;
+
+  /// No description provided for @hallPhotos.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hình ảnh nhà thờ'**
+  String get hallPhotos;
+
+  /// No description provided for @noHallTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có thông tin nhà thờ tổ'**
+  String get noHallTitle;
+
+  /// No description provided for @noHallBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản trị viên có thể bổ sung địa chỉ, lịch cúng lễ và người trông nom nhà thờ.'**
+  String get noHallBody;
+
+  /// No description provided for @ancestralGraves.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mộ phần tổ tiên'**
+  String get ancestralGraves;
+
+  /// No description provided for @addGrave.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thêm thông tin mộ phần'**
+  String get addGrave;
+
+  /// No description provided for @graveSearchHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tìm theo tên người đã khuất…'**
+  String get graveSearchHint;
+
+  /// No description provided for @allPlaces.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tất cả địa điểm'**
+  String get allPlaces;
+
+  /// No description provided for @noGraveFound.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tìm thấy mộ phần phù hợp.'**
+  String get noGraveFound;
+
+  /// No description provided for @noGravesTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có thông tin mộ phần'**
+  String get noGravesTitle;
+
+  /// No description provided for @noGravesBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản trị viên có thể bổ sung vị trí an táng và hướng dẫn chỉ đường để con cháu dễ dàng thăm viếng.'**
+  String get noGravesBody;
+
+  /// No description provided for @graveMapTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bản đồ vị trí mộ phần'**
+  String get graveMapTitle;
+
+  /// No description provided for @graveMapBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count} điểm an táng được đánh dấu. Bản đồ chi tiết sẽ có ở bước sau.'**
+  String graveMapBody(int count);
+
+  /// No description provided for @elder.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cụ {name}'**
+  String elder(String name);
+
+  /// No description provided for @viewDetail.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem chi tiết'**
+  String get viewDetail;
+
+  /// No description provided for @graveDetail.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chi tiết mộ phần'**
+  String get graveDetail;
+
+  /// No description provided for @editGrave.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cập nhật thông tin mộ phần'**
+  String get editGrave;
+
+  /// No description provided for @locationAndDirections.
+  ///
+  /// In vi, this message translates to:
+  /// **'Vị trí & Chỉ đường'**
+  String get locationAndDirections;
+
+  /// No description provided for @coordinates.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tọa độ'**
+  String get coordinates;
+
+  /// No description provided for @directions.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉ đường'**
+  String get directions;
+
+  /// No description provided for @epitaphAndCare.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thông tin bia mộ & Chăm sóc'**
+  String get epitaphAndCare;
+
+  /// No description provided for @buriedOn.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngày an táng'**
+  String get buriedOn;
+
+  /// No description provided for @yearlyAnniversary.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngày giỗ hàng năm'**
+  String get yearlyAnniversary;
+
+  /// No description provided for @lastRepair.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lần tu sửa gần nhất'**
+  String get lastRepair;
+
+  /// No description provided for @careNote.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ghi chú chăm sóc: {note}'**
+  String careNote(String note);
+
+  /// No description provided for @treeProfile.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hồ sơ gia phả'**
+  String get treeProfile;
+
+  /// No description provided for @memorialSpace.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không gian tưởng niệm'**
+  String get memorialSpace;
+
+  /// No description provided for @chooseMemorialPerson.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn người tưởng niệm'**
+  String get chooseMemorialPerson;
+
+  /// No description provided for @noMemorialTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có người để tưởng niệm'**
+  String get noMemorialTitle;
+
+  /// No description provided for @noMemorialBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên được đánh dấu \"Đã khuất\" sẽ xuất hiện tại đây.'**
+  String get noMemorialBody;
+
+  /// No description provided for @foreverInMemory.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mãi mãi trong ký ức gia đình'**
+  String get foreverInMemory;
+
+  /// No description provided for @nextAnniversaryNote.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngày giỗ sắp tới: {date} · {left}'**
+  String nextAnniversaryNote(String date, String left);
+
+  /// No description provided for @bioAndContributions.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tiểu sử & Đóng góp'**
+  String get bioAndContributions;
+
+  /// No description provided for @memoryPhotos.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hình ảnh kỷ niệm'**
+  String get memoryPhotos;
+
+  /// No description provided for @familyTributes.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lời tưởng nhớ của con cháu'**
+  String get familyTributes;
+
+  /// No description provided for @writeTribute.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gửi lời tưởng nhớ'**
+  String get writeTribute;
+
+  /// No description provided for @tributeLabel.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lời tưởng nhớ'**
+  String get tributeLabel;
+
+  /// No description provided for @tributeHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Viết đôi lời gửi đến {name}…'**
+  String tributeHint(String name);
+
+  /// No description provided for @send.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gửi'**
+  String get send;
+
+  /// No description provided for @noTributes.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có lời tưởng nhớ nào.'**
+  String get noTributes;
+
+  /// No description provided for @markAllRead.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đánh dấu đã đọc tất cả'**
+  String get markAllRead;
+
+  /// No description provided for @unreadCount.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count, plural, =0{Chưa đọc} other{Chưa đọc ({count})}}'**
+  String unreadCount(int count);
+
+  /// No description provided for @filterEvents.
+  ///
+  /// In vi, this message translates to:
+  /// **'Sự kiện'**
+  String get filterEvents;
+
+  /// No description provided for @filterClan.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gia tộc'**
+  String get filterClan;
+
+  /// No description provided for @yesterday.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hôm qua'**
+  String get yesterday;
+
+  /// No description provided for @earlier.
+  ///
+  /// In vi, this message translates to:
+  /// **'Trước đó'**
+  String get earlier;
+
+  /// No description provided for @minutesAgo.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count, plural, =0{Vừa xong} other{{count} phút trước}}'**
+  String minutesAgo(int count);
+
+  /// No description provided for @hoursAgo.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count} giờ trước'**
+  String hoursAgo(int count);
+
+  /// No description provided for @read.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã đọc'**
+  String get read;
+
+  /// No description provided for @joinRequest.
+  ///
+  /// In vi, this message translates to:
+  /// **'Yêu cầu tham gia'**
+  String get joinRequest;
+
+  /// No description provided for @approve.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phê duyệt'**
+  String get approve;
+
+  /// No description provided for @reject.
+  ///
+  /// In vi, this message translates to:
+  /// **'Từ chối'**
+  String get reject;
+
+  /// No description provided for @noNotificationsTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có thông báo mới'**
+  String get noNotificationsTitle;
+
+  /// No description provided for @noNotificationsBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Các nhắc nhở ngày giỗ, sinh nhật và hoạt động của gia tộc sẽ hiển thị tại đây.'**
+  String get noNotificationsBody;
+
+  /// No description provided for @viewAllNotifications.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem tất cả thông báo'**
+  String get viewAllNotifications;
+
+  /// No description provided for @confirm.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác nhận'**
+  String get confirm;
+
+  /// No description provided for @clanCode.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã gia tộc: {code}'**
+  String clanCode(String code);
+
+  /// No description provided for @editClanInfo.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chỉnh sửa thông tin gia tộc'**
+  String get editClanInfo;
+
+  /// No description provided for @accounts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tài khoản'**
+  String get accounts;
+
+  /// No description provided for @pendingApproval.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chờ duyệt'**
+  String get pendingApproval;
+
+  /// No description provided for @adminFunctions.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chức năng quản trị'**
+  String get adminFunctions;
+
+  /// No description provided for @manageMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản lý thành viên gia phả'**
+  String get manageMembers;
+
+  /// No description provided for @manageBranches.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản lý chi họ'**
+  String get manageBranches;
+
+  /// No description provided for @branchCount.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count} chi'**
+  String branchCount(int count);
+
+  /// No description provided for @branchLeader.
+  ///
+  /// In vi, this message translates to:
+  /// **'Trưởng chi: {name}'**
+  String branchLeader(String name);
+
+  /// No description provided for @manageAccounts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản lý tài khoản và phân quyền'**
+  String get manageAccounts;
+
+  /// No description provided for @joinRequests.
+  ///
+  /// In vi, this message translates to:
+  /// **'Yêu cầu tham gia'**
+  String get joinRequests;
+
+  /// No description provided for @pendingCount.
+  ///
+  /// In vi, this message translates to:
+  /// **'{count} chờ duyệt'**
+  String pendingCount(int count);
+
+  /// No description provided for @inviteMembers.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mời thành viên'**
+  String get inviteMembers;
+
+  /// No description provided for @editHistory.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lịch sử chỉnh sửa'**
+  String get editHistory;
+
+  /// No description provided for @noEdits.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có chỉnh sửa nào.'**
+  String get noEdits;
+
+  /// No description provided for @exportData.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xuất dữ liệu gia phả'**
+  String get exportData;
+
+  /// No description provided for @clanPrivacy.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quyền riêng tư của gia tộc'**
+  String get clanPrivacy;
+
+  /// No description provided for @requireApproval.
+  ///
+  /// In vi, this message translates to:
+  /// **'Yêu cầu quản trị viên phê duyệt thành viên mới'**
+  String get requireApproval;
+
+  /// No description provided for @hidePhone.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ẩn số điện thoại thành viên còn sống'**
+  String get hidePhone;
+
+  /// No description provided for @transferAdmin.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chuyển quyền quản trị'**
+  String get transferAdmin;
+
+  /// No description provided for @transferAdminBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bàn giao quyền quản trị cho một thành viên khác trong gia tộc.'**
+  String get transferAdminBody;
+
+  /// No description provided for @chooseReceiver.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chọn người nhận chuyển quyền'**
+  String get chooseReceiver;
+
+  /// No description provided for @noReceiver.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa có tài khoản nào khác để chuyển quyền'**
+  String get noReceiver;
+
+  /// No description provided for @transferConfirmTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác nhận chuyển quyền quản trị'**
+  String get transferConfirmTitle;
+
+  /// No description provided for @transferConfirmBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Sau khi chuyển quyền cho {name}, bạn sẽ trở thành thành viên thông thường và không thể tự hoàn tác.'**
+  String transferConfirmBody(String name);
+
+  /// No description provided for @sensitiveArea.
+  ///
+  /// In vi, this message translates to:
+  /// **'Khu vực thao tác nhạy cảm'**
+  String get sensitiveArea;
+
+  /// No description provided for @leaveClan.
+  ///
+  /// In vi, this message translates to:
+  /// **'Rời khỏi gia tộc'**
+  String get leaveClan;
+
+  /// No description provided for @leaveClanTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Rời khỏi {name}?'**
+  String leaveClanTitle(String name);
+
+  /// No description provided for @leaveClanBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bạn sẽ không xem được gia phả này nữa cho tới khi được mời lại.'**
+  String get leaveClanBody;
+
+  /// No description provided for @deleteClan.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa gia tộc vĩnh viễn'**
+  String get deleteClan;
+
+  /// No description provided for @deleteClanTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xóa vĩnh viễn {name}?'**
+  String deleteClanTitle(String name);
+
+  /// No description provided for @deleteClanBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Toàn bộ gia phả, kỷ vật và sự kiện của gia tộc sẽ bị xóa với mọi thành viên. Thao tác này không thể hoàn tác.'**
+  String get deleteClanBody;
+
+  /// No description provided for @accountsTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên và phân quyền'**
+  String get accountsTitle;
+
+  /// No description provided for @accountSearchHint.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tìm theo tên tài khoản…'**
+  String get accountSearchHint;
+
+  /// No description provided for @activeAccounts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đang tham gia ({count})'**
+  String activeAccounts(int count);
+
+  /// No description provided for @pendingAccounts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chờ phê duyệt ({count})'**
+  String pendingAccounts(int count);
+
+  /// No description provided for @accountNotFound.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không tìm thấy tài khoản phù hợp.'**
+  String get accountNotFound;
+
+  /// No description provided for @noPendingAccounts.
+  ///
+  /// In vi, this message translates to:
+  /// **'Không có yêu cầu nào đang chờ.'**
+  String get noPendingAccounts;
+
+  /// No description provided for @roleLeader.
+  ///
+  /// In vi, this message translates to:
+  /// **'Trưởng tộc'**
+  String get roleLeader;
+
+  /// No description provided for @roleLeaderBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem, thêm, chỉnh sửa, xóa, mời thành viên và quản lý quyền'**
+  String get roleLeaderBody;
+
+  /// No description provided for @roleAdminBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem, thêm, chỉnh sửa, xóa và mời thành viên'**
+  String get roleAdminBody;
+
+  /// No description provided for @roleMemberBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem gia phả, kỷ vật và sự kiện'**
+  String get roleMemberBody;
+
+  /// No description provided for @accountActive.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đang hoạt động'**
+  String get accountActive;
+
+  /// No description provided for @linkedTo.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hồ sơ gia phả: {name}'**
+  String linkedTo(String name);
+
+  /// No description provided for @notLinked.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chưa liên kết hồ sơ gia phả'**
+  String get notLinked;
+
+  /// No description provided for @link.
+  ///
+  /// In vi, this message translates to:
+  /// **'Liên kết'**
+  String get link;
+
+  /// No description provided for @linkProfile.
+  ///
+  /// In vi, this message translates to:
+  /// **'Liên kết hồ sơ gia phả'**
+  String get linkProfile;
+
+  /// No description provided for @changeRole.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đổi quyền'**
+  String get changeRole;
+
+  /// No description provided for @updateRole.
+  ///
+  /// In vi, this message translates to:
+  /// **'Cập nhật vai trò'**
+  String get updateRole;
+
+  /// No description provided for @changeRoleTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xác nhận thay đổi quyền'**
+  String get changeRoleTitle;
+
+  /// No description provided for @changeRoleBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thay đổi vai trò sẽ ảnh hưởng trực tiếp đến quyền chỉnh sửa dữ liệu gia phả và phê duyệt thành viên.'**
+  String get changeRoleBody;
+
+  /// No description provided for @scanToJoin.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quét mã để gửi yêu cầu tham gia gia phả'**
+  String get scanToJoin;
+
+  /// No description provided for @validUntil.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hiệu lực đến {date} (còn {days} ngày)'**
+  String validUntil(String date, int days);
+
+  /// No description provided for @copyCode.
+  ///
+  /// In vi, this message translates to:
+  /// **'Sao chép mã mời'**
+  String get copyCode;
+
+  /// No description provided for @copied.
+  ///
+  /// In vi, this message translates to:
+  /// **'Đã sao chép'**
+  String get copied;
+
+  /// No description provided for @shareLink.
+  ///
+  /// In vi, this message translates to:
+  /// **'Chia sẻ liên kết'**
+  String get shareLink;
+
+  /// No description provided for @saveQr.
+  ///
+  /// In vi, this message translates to:
+  /// **'Lưu mã QR'**
+  String get saveQr;
+
+  /// No description provided for @approvalNote.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thành viên mới tham gia qua mã mời hoặc mã QR cần được quản trị viên phê duyệt trước khi xem thông tin gia phả.'**
+  String get approvalNote;
+
+  /// No description provided for @manageInvite.
+  ///
+  /// In vi, this message translates to:
+  /// **'Quản lý mã mời'**
+  String get manageInvite;
+
+  /// No description provided for @regenerateCode.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tạo mã mới'**
+  String get regenerateCode;
+
+  /// No description provided for @revokeCode.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thu hồi mã'**
+  String get revokeCode;
+
+  /// No description provided for @regenerateTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tạo mã mời mới?'**
+  String get regenerateTitle;
+
+  /// No description provided for @revokeTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Thu hồi mã mời?'**
+  String get revokeTitle;
+
+  /// No description provided for @oldCodeInvalid.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã cũ sẽ không còn hiệu lực.'**
+  String get oldCodeInvalid;
+
+  /// No description provided for @codeRevokedTitle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Mã mời đã được thu hồi'**
+  String get codeRevokedTitle;
+
+  /// No description provided for @codeRevokedBody.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hãy tạo mã mới khi muốn mời thêm thành viên.'**
+  String get codeRevokedBody;
+
+  /// No description provided for @layoutPreview.
+  ///
+  /// In vi, this message translates to:
+  /// **'Bản xem trước bố cục'**
+  String get layoutPreview;
+
+  /// No description provided for @exportFormat.
+  ///
+  /// In vi, this message translates to:
+  /// **'Định dạng xuất'**
+  String get exportFormat;
+
+  /// No description provided for @exportScope.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phạm vi gia phả'**
+  String get exportScope;
+
+  /// No description provided for @paperSize.
+  ///
+  /// In vi, this message translates to:
+  /// **'Khổ giấy'**
+  String get paperSize;
+
+  /// No description provided for @paperOrientation.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hướng giấy'**
+  String get paperOrientation;
+
+  /// No description provided for @paperPortrait.
+  ///
+  /// In vi, this message translates to:
+  /// **'Dọc'**
+  String get paperPortrait;
+
+  /// No description provided for @paperLandscape.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ngang'**
+  String get paperLandscape;
+
+  /// No description provided for @exportStyle.
+  ///
+  /// In vi, this message translates to:
+  /// **'Phong cách trình bày'**
+  String get exportStyle;
+
+  /// No description provided for @styleTraditional.
+  ///
+  /// In vi, this message translates to:
+  /// **'Truyền thống'**
+  String get styleTraditional;
+
+  /// No description provided for @styleMinimal.
+  ///
+  /// In vi, this message translates to:
+  /// **'Tối giản'**
+  String get styleMinimal;
+
+  /// No description provided for @exportPhotos.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hiển thị ảnh đại diện'**
+  String get exportPhotos;
+
+  /// No description provided for @exportYears.
+  ///
+  /// In vi, this message translates to:
+  /// **'Hiển thị năm sinh – năm mất'**
+  String get exportYears;
+
+  /// No description provided for @exportHidePrivate.
+  ///
+  /// In vi, this message translates to:
+  /// **'Ẩn thông tin riêng tư người còn sống'**
+  String get exportHidePrivate;
+
+  /// No description provided for @exportHeading.
+  ///
+  /// In vi, this message translates to:
+  /// **'GIA PHẢ {clan}'**
+  String exportHeading(String clan);
+
+  /// No description provided for @exportFileName.
+  ///
+  /// In vi, this message translates to:
+  /// **'Gia phả {clan} {year}'**
+  String exportFileName(String clan, String year);
+
+  /// No description provided for @preview.
+  ///
+  /// In vi, this message translates to:
+  /// **'Xem trước'**
+  String get preview;
 }
 
 class _AppLocalizationsDelegate

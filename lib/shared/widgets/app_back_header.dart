@@ -6,9 +6,15 @@ import 'package:gia_toc_so/core/theme/app_spacing.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
 
 class AppBackHeader extends StatelessWidget {
-  const AppBackHeader({super.key, this.title, this.actions = const []});
+  const AppBackHeader({
+    super.key,
+    this.title,
+    this.subtitle,
+    this.actions = const [],
+  });
 
   final String? title;
+  final String? subtitle;
   final List<Widget> actions;
 
   @override
@@ -28,7 +34,16 @@ class AppBackHeader extends StatelessWidget {
         ),
       ),
       if (title != null)
-        Expanded(child: Text(title!, style: context.textTheme.titleLarge)),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(title!, style: context.textTheme.titleLarge),
+              if (subtitle != null)
+                Text(subtitle!, style: context.textTheme.bodySmall),
+            ],
+          ),
+        ),
       ...actions,
     ],
   );

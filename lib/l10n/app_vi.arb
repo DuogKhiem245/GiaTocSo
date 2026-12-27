@@ -510,5 +510,664 @@
   "requestDeleteAccount": "Yêu cầu xóa tài khoản",
   "securityChangeTitle": "Xác nhận thay đổi bảo mật",
   "securityChangeBody": "Thay đổi này ảnh hưởng đến cách bạn đăng nhập và mở ứng dụng.",
-  "pickSolarDate": "Chọn ngày dương lịch"
+  "pickSolarDate": "Chọn ngày dương lịch",
+  "treeTitle": "Cây gia phả {clan}",
+  "@treeTitle": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMembers": "Tìm kiếm thành viên",
+  "generationRange": "Đời {first} – {last}",
+  "@generationRange": {
+    "placeholders": {
+      "first": {
+        "type": "int"
+      },
+      "last": {
+        "type": "int"
+      }
+    }
+  },
+  "allGenerations": "Tất cả đời",
+  "allBranches": "Tất cả chi",
+  "branchValue": "Chi {number}",
+  "@branchValue": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "treeRoot": "Gốc: {name}",
+  "@treeRoot": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseTreeRoot": "Chọn người làm gốc",
+  "generationOrdinal": "Đời thứ {number}",
+  "@generationOrdinal": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "generationBranch": "Đời thứ {generation} · Chi {branch}",
+  "@generationBranch": {
+    "placeholders": {
+      "generation": {
+        "type": "int"
+      },
+      "branch": {
+        "type": "int"
+      }
+    }
+  },
+  "wifeLabel": "Phu nhân · Đời {number}",
+  "@wifeLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "husbandLabel": "Phu quân · Đời {number}",
+  "@husbandLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "youLabel": "Đời thứ {number} · Bạn",
+  "@youLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "you": "Bạn",
+  "untilNow": "nay",
+  "expandBranch": "Mở rộng nhánh ({count})",
+  "@expandBranch": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "collapseBranch": "Thu gọn nhánh",
+  "treeGestureHint": "Chụm để thu phóng · Kéo để di chuyển",
+  "zoomIn": "Phóng to",
+  "zoomOut": "Thu nhỏ",
+  "centerTree": "Căn giữa cây gia phả",
+  "fullScreen": "Toàn màn hình",
+  "emptyTreeTitle": "Cây gia phả chưa có ai",
+  "emptyTreeBody": "Hãy thêm người đầu tiên để bắt đầu dựng gia phả.",
+  "clanMembers": "Thành viên gia tộc",
+  "memberSearchHint": "Tìm kiếm theo họ tên…",
+  "memberNotFound": "Không tìm thấy thành viên phù hợp.",
+  "memberStatus": "Trạng thái",
+  "living": "Còn sống",
+  "deceased": "Đã khuất",
+  "groupBy": "Nhóm theo",
+  "byGeneration": "Theo thế hệ",
+  "byBranch": "Theo chi họ",
+  "bornIn": "Sinh {year}",
+  "@bornIn": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "memberProfile": "Hồ sơ thành viên",
+  "knownAs": "Tên thường gọi: {name}",
+  "@knownAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "viewOnTree": "Xem trên gia phả",
+  "personalInfo": "Thông tin cá nhân",
+  "birthDate": "Ngày sinh",
+  "birthYear": "Năm sinh",
+  "deathYear": "Năm mất",
+  "homePlace": "Quê quán",
+  "residence": "Nơi ở hiện nay",
+  "occupation": "Nghề nghiệp",
+  "contactPrivate": "Thông tin liên hệ riêng tư được bảo vệ theo cài đặt quyền riêng tư.",
+  "biography": "Tiểu sử",
+  "familyRelations": "Quan hệ gia đình",
+  "noRelations": "Chưa liên kết với ai trong gia phả.",
+  "father": "Cha",
+  "mother": "Mẹ",
+  "husband": "Chồng",
+  "wife": "Vợ",
+  "spouse": "Vợ / Chồng",
+  "siblings": "Anh chị em",
+  "children": "Con cái",
+  "relatedPhotos": "Hình ảnh & kỷ vật liên quan",
+  "addMember": "Thêm thành viên",
+  "editMember": "Chỉnh sửa thành viên",
+  "lastUpdated": "Cập nhật gần nhất: {name} · {date}",
+  "@lastUpdated": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "portrait": "Ảnh đại diện",
+  "portraitHint": "Chọn chân dung rõ nét để hiển thị trên cây gia phả.",
+  "uploadFromDevice": "Tải ảnh từ thiết bị",
+  "changePortrait": "Thay đổi ảnh đại diện",
+  "basicInfo": "Thông tin cơ bản",
+  "memberName": "Họ và tên *",
+  "memberNameHint": "Ví dụ: Dương Hoàng Nam",
+  "nickname": "Tên thường gọi",
+  "nicknameHint": "Ví dụ: Bé Bo",
+  "gender": "Giới tính",
+  "male": "Nam",
+  "female": "Nữ",
+  "birthDateHint": "DD/MM/YYYY hoặc chỉ năm (VD: 1995)",
+  "birthYearHint": "Ví dụ: 1995",
+  "birthYearOnly": "Chưa rõ ngày/tháng chính xác (chỉ nhập năm)",
+  "sameSolarDate": "Dương lịch: {date}",
+  "@sameSolarDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sameLunarDate": "Âm lịch: {date}",
+  "@sameLunarDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "errorDate": "Ngày chưa hợp lệ",
+  "errorDeathYear": "Năm mất phải sau năm sinh",
+  "branchAndRelations": "Chi họ & Quan hệ gia phả",
+  "branch": "Chi họ",
+  "generationSuggested": "Thế hệ (Gợi ý)",
+  "chooseMember": "Chọn hoặc tìm thành viên…",
+  "clearChoice": "Bỏ chọn",
+  "addOtherRelation": "Thêm cha mẹ nuôi hoặc cuộc hôn nhân khác",
+  "moreInfoAndPrivacy": "Thông tin thêm & Quyền hiển thị",
+  "biographyHint": "Ghi chép ngắn về cuộc đời, học vấn hoặc đóng góp…",
+  "infoVisibility": "Quyền hiển thị thông tin",
+  "visibilityClan": "Tất cả thành viên trong gia tộc",
+  "visibilityRelatives": "Chỉ quản trị viên và người thân trực tiếp",
+  "saveChanges": "Lưu thay đổi",
+  "dangerZone": "Thao tác nguy hiểm",
+  "deleteMemberBody": "Xóa thành viên sẽ làm gián đoạn liên kết giữa các đời trên cây gia phả. Hãy cân nhắc kỹ trước khi thực hiện.",
+  "deleteMember": "Xóa thành viên",
+  "deleteMemberTitle": "Xác nhận xóa {name}?",
+  "@deleteMemberTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteMemberWarning": "Thao tác này không thể hoàn tác.",
+  "memberA": "Thành viên A",
+  "memberAYou": "Thành viên A (Mặc định là bạn)",
+  "memberB": "Thành viên B",
+  "swapMembers": "Hoán đổi hai thành viên",
+  "findKinship": "Tra cứu quan hệ",
+  "chooseTwoMembers": "Vui lòng chọn đủ hai thành viên",
+  "youCall": "Bạn gọi {name} là",
+  "@youCall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "memberCalls": "{a} gọi {b} là",
+  "@memberCalls": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "kinshipOwn": "{b} là {term} của {a}.",
+  "@kinshipOwn": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "kinshipViaFather": "{b} là {term} của cha {a} ({parent}), thuộc Đời thứ {generation} · Chi {branch}.",
+  "@kinshipViaFather": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "term": {
+        "type": "String"
+      },
+      "parent": {
+        "type": "String"
+      },
+      "generation": {
+        "type": "int"
+      },
+      "branch": {
+        "type": "int"
+      }
+    }
+  },
+  "kinshipViaMother": "{b} là {term} của mẹ {a} ({parent}), thuộc Đời thứ {generation} · Chi {branch}.",
+  "@kinshipViaMother": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      },
+      "term": {
+        "type": "String"
+      },
+      "parent": {
+        "type": "String"
+      },
+      "generation": {
+        "type": "int"
+      },
+      "branch": {
+        "type": "int"
+      }
+    }
+  },
+  "youInSentence": "bạn",
+  "reverseWay": "Chiều ngược lại",
+  "callsYou": "Gọi bạn là {term}",
+  "@callsYou": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "callsOther": "Gọi {name} là {term}",
+  "@callsOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "relationPath": "Sơ đồ đường dẫn quan hệ",
+  "viewOnFamilyTree": "Xem trên cây gia phả",
+  "kinshipUnknown": "Chưa đủ dữ liệu xác định vai vế",
+  "kinshipUnknownBody": "Hai thành viên chưa có liên kết cha mẹ tới một tổ tiên chung trong cây gia phả. App cũng chưa tính được họ hàng bên thông gia.",
+  "clanChronicle": "Biên niên sử dòng họ",
+  "clanOrigins": "Nguồn gốc gia tộc",
+  "founder": "Vị Thủy tổ",
+  "foundedIn": "Năm hình thành",
+  "foundedValue": "Năm {year} ({generations} đời)",
+  "@foundedValue": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      },
+      "generations": {
+        "type": "int"
+      }
+    }
+  },
+  "historicMilestones": "Các cột mốc lịch sử",
+  "noMilestones": "Chưa có cột mốc nào.",
+  "familyPrecepts": "Truyền thống & Gia huấn",
+  "historicDocuments": "Tài liệu lịch sử liên quan",
+  "addMilestone": "Thêm cột mốc lịch sử",
+  "milestoneYear": "Năm *",
+  "milestoneYearHint": "Ví dụ: 1975",
+  "milestoneTitle": "Tiêu đề *",
+  "milestoneTitleHint": "Ví dụ: Trùng tu nhà thờ tổ",
+  "milestoneBody": "Mô tả",
+  "saveMilestone": "Lưu cột mốc",
+  "editHall": "Chỉnh sửa thông tin nhà thờ tổ",
+  "clanHall": "TỪ ĐƯỜNG {clan}",
+  "@clanHall": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      }
+    }
+  },
+  "hallDirections": "Chỉ đường đến nhà thờ tổ",
+  "hallHistory": "Lịch sử xây dựng & Phụ trách",
+  "caretaker": "Người trông nom & phụ trách",
+  "ritualSchedule": "Lịch cúng lễ & Giỗ tổ",
+  "visitorRules": "Nội quy & Lưu ý khi đến thăm",
+  "hallPhotos": "Hình ảnh nhà thờ",
+  "noHallTitle": "Chưa có thông tin nhà thờ tổ",
+  "noHallBody": "Quản trị viên có thể bổ sung địa chỉ, lịch cúng lễ và người trông nom nhà thờ.",
+  "ancestralGraves": "Mộ phần tổ tiên",
+  "addGrave": "Thêm thông tin mộ phần",
+  "graveSearchHint": "Tìm theo tên người đã khuất…",
+  "allPlaces": "Tất cả địa điểm",
+  "noGraveFound": "Không tìm thấy mộ phần phù hợp.",
+  "noGravesTitle": "Chưa có thông tin mộ phần",
+  "noGravesBody": "Quản trị viên có thể bổ sung vị trí an táng và hướng dẫn chỉ đường để con cháu dễ dàng thăm viếng.",
+  "graveMapTitle": "Bản đồ vị trí mộ phần",
+  "graveMapBody": "{count} điểm an táng được đánh dấu. Bản đồ chi tiết sẽ có ở bước sau.",
+  "@graveMapBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "elder": "Cụ {name}",
+  "@elder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "viewDetail": "Xem chi tiết",
+  "graveDetail": "Chi tiết mộ phần",
+  "editGrave": "Cập nhật thông tin mộ phần",
+  "locationAndDirections": "Vị trí & Chỉ đường",
+  "coordinates": "Tọa độ",
+  "directions": "Chỉ đường",
+  "epitaphAndCare": "Thông tin bia mộ & Chăm sóc",
+  "buriedOn": "Ngày an táng",
+  "yearlyAnniversary": "Ngày giỗ hàng năm",
+  "lastRepair": "Lần tu sửa gần nhất",
+  "careNote": "Ghi chú chăm sóc: {note}",
+  "@careNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "treeProfile": "Hồ sơ gia phả",
+  "memorialSpace": "Không gian tưởng niệm",
+  "chooseMemorialPerson": "Chọn người tưởng niệm",
+  "noMemorialTitle": "Chưa có người để tưởng niệm",
+  "noMemorialBody": "Thành viên được đánh dấu \"Đã khuất\" sẽ xuất hiện tại đây.",
+  "foreverInMemory": "Mãi mãi trong ký ức gia đình",
+  "nextAnniversaryNote": "Ngày giỗ sắp tới: {date} · {left}",
+  "@nextAnniversaryNote": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "bioAndContributions": "Tiểu sử & Đóng góp",
+  "memoryPhotos": "Hình ảnh kỷ niệm",
+  "familyTributes": "Lời tưởng nhớ của con cháu",
+  "writeTribute": "Gửi lời tưởng nhớ",
+  "tributeLabel": "Lời tưởng nhớ",
+  "tributeHint": "Viết đôi lời gửi đến {name}…",
+  "@tributeHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "send": "Gửi",
+  "noTributes": "Chưa có lời tưởng nhớ nào.",
+  "markAllRead": "Đánh dấu đã đọc tất cả",
+  "unreadCount": "{count, plural, =0{Chưa đọc} other{Chưa đọc ({count})}}",
+  "@unreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterEvents": "Sự kiện",
+  "filterClan": "Gia tộc",
+  "yesterday": "Hôm qua",
+  "earlier": "Trước đó",
+  "minutesAgo": "{count, plural, =0{Vừa xong} other{{count} phút trước}}",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count} giờ trước",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "read": "Đã đọc",
+  "joinRequest": "Yêu cầu tham gia",
+  "approve": "Phê duyệt",
+  "reject": "Từ chối",
+  "noNotificationsTitle": "Chưa có thông báo mới",
+  "noNotificationsBody": "Các nhắc nhở ngày giỗ, sinh nhật và hoạt động của gia tộc sẽ hiển thị tại đây.",
+  "viewAllNotifications": "Xem tất cả thông báo",
+  "confirm": "Xác nhận",
+  "clanCode": "Mã gia tộc: {code}",
+  "@clanCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "editClanInfo": "Chỉnh sửa thông tin gia tộc",
+  "accounts": "Tài khoản",
+  "pendingApproval": "Chờ duyệt",
+  "adminFunctions": "Chức năng quản trị",
+  "manageMembers": "Quản lý thành viên gia phả",
+  "manageBranches": "Quản lý chi họ",
+  "branchCount": "{count} chi",
+  "@branchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "branchLeader": "Trưởng chi: {name}",
+  "@branchLeader": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "manageAccounts": "Quản lý tài khoản và phân quyền",
+  "joinRequests": "Yêu cầu tham gia",
+  "pendingCount": "{count} chờ duyệt",
+  "@pendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inviteMembers": "Mời thành viên",
+  "editHistory": "Lịch sử chỉnh sửa",
+  "noEdits": "Chưa có chỉnh sửa nào.",
+  "exportData": "Xuất dữ liệu gia phả",
+  "clanPrivacy": "Quyền riêng tư của gia tộc",
+  "requireApproval": "Yêu cầu quản trị viên phê duyệt thành viên mới",
+  "hidePhone": "Ẩn số điện thoại thành viên còn sống",
+  "transferAdmin": "Chuyển quyền quản trị",
+  "transferAdminBody": "Bàn giao quyền quản trị cho một thành viên khác trong gia tộc.",
+  "chooseReceiver": "Chọn người nhận chuyển quyền",
+  "noReceiver": "Chưa có tài khoản nào khác để chuyển quyền",
+  "transferConfirmTitle": "Xác nhận chuyển quyền quản trị",
+  "transferConfirmBody": "Sau khi chuyển quyền cho {name}, bạn sẽ trở thành thành viên thông thường và không thể tự hoàn tác.",
+  "@transferConfirmBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sensitiveArea": "Khu vực thao tác nhạy cảm",
+  "leaveClan": "Rời khỏi gia tộc",
+  "leaveClanTitle": "Rời khỏi {name}?",
+  "@leaveClanTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "leaveClanBody": "Bạn sẽ không xem được gia phả này nữa cho tới khi được mời lại.",
+  "deleteClan": "Xóa gia tộc vĩnh viễn",
+  "deleteClanTitle": "Xóa vĩnh viễn {name}?",
+  "@deleteClanTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteClanBody": "Toàn bộ gia phả, kỷ vật và sự kiện của gia tộc sẽ bị xóa với mọi thành viên. Thao tác này không thể hoàn tác.",
+  "accountsTitle": "Thành viên và phân quyền",
+  "accountSearchHint": "Tìm theo tên tài khoản…",
+  "activeAccounts": "Đang tham gia ({count})",
+  "@activeAccounts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingAccounts": "Chờ phê duyệt ({count})",
+  "@pendingAccounts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountNotFound": "Không tìm thấy tài khoản phù hợp.",
+  "noPendingAccounts": "Không có yêu cầu nào đang chờ.",
+  "roleLeader": "Trưởng tộc",
+  "roleLeaderBody": "Xem, thêm, chỉnh sửa, xóa, mời thành viên và quản lý quyền",
+  "roleAdminBody": "Xem, thêm, chỉnh sửa, xóa và mời thành viên",
+  "roleMemberBody": "Xem gia phả, kỷ vật và sự kiện",
+  "accountActive": "Đang hoạt động",
+  "linkedTo": "Hồ sơ gia phả: {name}",
+  "@linkedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notLinked": "Chưa liên kết hồ sơ gia phả",
+  "link": "Liên kết",
+  "linkProfile": "Liên kết hồ sơ gia phả",
+  "changeRole": "Đổi quyền",
+  "updateRole": "Cập nhật vai trò",
+  "changeRoleTitle": "Xác nhận thay đổi quyền",
+  "changeRoleBody": "Thay đổi vai trò sẽ ảnh hưởng trực tiếp đến quyền chỉnh sửa dữ liệu gia phả và phê duyệt thành viên.",
+  "scanToJoin": "Quét mã để gửi yêu cầu tham gia gia phả",
+  "validUntil": "Hiệu lực đến {date} (còn {days} ngày)",
+  "@validUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "copyCode": "Sao chép mã mời",
+  "copied": "Đã sao chép",
+  "shareLink": "Chia sẻ liên kết",
+  "saveQr": "Lưu mã QR",
+  "approvalNote": "Thành viên mới tham gia qua mã mời hoặc mã QR cần được quản trị viên phê duyệt trước khi xem thông tin gia phả.",
+  "manageInvite": "Quản lý mã mời",
+  "regenerateCode": "Tạo mã mới",
+  "revokeCode": "Thu hồi mã",
+  "regenerateTitle": "Tạo mã mời mới?",
+  "revokeTitle": "Thu hồi mã mời?",
+  "oldCodeInvalid": "Mã cũ sẽ không còn hiệu lực.",
+  "codeRevokedTitle": "Mã mời đã được thu hồi",
+  "codeRevokedBody": "Hãy tạo mã mới khi muốn mời thêm thành viên.",
+  "layoutPreview": "Bản xem trước bố cục",
+  "exportFormat": "Định dạng xuất",
+  "exportScope": "Phạm vi gia phả",
+  "paperSize": "Khổ giấy",
+  "paperOrientation": "Hướng giấy",
+  "paperPortrait": "Dọc",
+  "paperLandscape": "Ngang",
+  "exportStyle": "Phong cách trình bày",
+  "styleTraditional": "Truyền thống",
+  "styleMinimal": "Tối giản",
+  "exportPhotos": "Hiển thị ảnh đại diện",
+  "exportYears": "Hiển thị năm sinh – năm mất",
+  "exportHidePrivate": "Ẩn thông tin riêng tư người còn sống",
+  "exportHeading": "GIA PHẢ {clan}",
+  "@exportHeading": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      }
+    }
+  },
+  "exportFileName": "Gia phả {clan} {year}",
+  "@exportFileName": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "preview": "Xem trước"
 }
