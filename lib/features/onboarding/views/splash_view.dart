@@ -3,8 +3,10 @@
 import 'package:adaptive_platform_ui/adaptive_platform_ui.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
+import 'package:gia_toc_so/core/storage/local_storage.dart';
 import 'package:gia_toc_so/core/theme/app_colors.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
+import 'package:gia_toc_so/features/main_navigation/views/main_tabs_view.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'onboarding_view.dart';
@@ -23,7 +25,13 @@ class _SplashViewState extends State<SplashView> {
   void initState() {
     super.initState();
     Future.delayed(const Duration(milliseconds: 2800), () {
-      if (mounted) context.pushAndClear(const OnboardingView());
+      if (!mounted) return;
+      // Đã xem onboarding thì vào thẳng trang chủ.
+      context.pushAndClear(
+        LocalStorage.onboardingSeen
+            ? const MainTabsView()
+            : const OnboardingView(),
+      );
     });
   }
 

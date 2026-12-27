@@ -14,7 +14,7 @@ AdaptiveBottomNavigationBar buildMainNavigationBar(
   final native = PlatformInfo.isIOS26OrHigher();
   return AdaptiveBottomNavigationBar(
     selectedIndex: selectedIndex,
-    selectedItemColor: PlatformInfo.isIOS ? context.colorScheme.primary : null,
+    selectedItemColor: PlatformInfo.isIOS ? context.highlightColor : null,
     unselectedItemColor: context.colorScheme.onSurface,
     onTap: onTap,
     items: [

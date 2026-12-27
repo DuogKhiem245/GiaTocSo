@@ -1,11 +1,11 @@
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
 import 'package:gia_toc_so/core/theme/app_spacing.dart';
+import 'package:gia_toc_so/shared/widgets/app_badge.dart';
 import 'package:gia_toc_so/shared/widgets/app_card.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
 
 import '../../models/clan.dart';
-import 'clan_badge.dart';
 import 'clan_summary.dart';
 
 /// Thẻ gia tộc đã tham gia, chạm để vào. Thẻ đang sử dụng có viền đậm.
@@ -52,11 +52,11 @@ class ClanCard extends StatelessWidget {
                 crossAxisAlignment: WrapCrossAlignment.center,
                 runSpacing: AppSpacing.sm,
                 children: [
-                  ClanBadge(
+                  AppBadge(
                     label: clan.isAdmin ? l10n.roleAdmin : l10n.roleMember,
                   ),
                   if (active)
-                    ClanBadge(label: l10n.clanActive, filled: true)
+                    AppBadge(label: l10n.clanActive, filled: true)
                   else
                     Text(
                       l10n.clanSwitch,

@@ -58,15 +58,13 @@ class AppButton extends StatelessWidget {
               child: Text(
                 label,
                 textAlign: TextAlign.center,
-                style: context.textTheme.labelLarge!.copyWith(color: foreground),
+                style: context.textTheme.labelLarge!.copyWith(
+                  color: foreground,
+                ),
               ),
             ),
             if (trailingIcon != null)
-              Icon(
-                trailingIcon,
-                size: 18,
-                color: foreground,
-              ),
+              Icon(trailingIcon, size: 18, color: foreground),
           ],
         ),
       ),

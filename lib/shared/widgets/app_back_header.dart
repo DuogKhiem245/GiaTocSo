@@ -1,4 +1,4 @@
-// Đầu trang có nút quay lại, kèm tiêu đề nếu có.
+// Đầu trang có nút quay lại, kèm tiêu đề và các nút bên phải nếu có.
 
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:gia_toc_so/core/extensions/context_extensions.dart';
@@ -6,9 +6,10 @@ import 'package:gia_toc_so/core/theme/app_spacing.dart';
 import 'package:material_ui/material_ui.dart' show Icons;
 
 class AppBackHeader extends StatelessWidget {
-  const AppBackHeader({super.key, this.title});
+  const AppBackHeader({super.key, this.title, this.actions = const []});
 
   final String? title;
+  final List<Widget> actions;
 
   @override
   Widget build(BuildContext context) => Row(
@@ -28,6 +29,7 @@ class AppBackHeader extends StatelessWidget {
       ),
       if (title != null)
         Expanded(child: Text(title!, style: context.textTheme.titleLarge)),
+      ...actions,
     ],
   );
 }

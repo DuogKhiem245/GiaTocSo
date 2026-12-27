@@ -172,5 +172,343 @@
   "tabTree": "Gia phả",
   "tabCalendar": "Lịch",
   "tabHeirlooms": "Kỷ vật",
-  "tabProfile": "Cá nhân"
+  "tabProfile": "Cá nhân",
+  "cancel": "Huỷ",
+  "choose": "Chọn",
+  "close": "Đóng",
+  "edit": "Chỉnh sửa",
+  "share": "Chia sẻ",
+  "more": "Thêm tuỳ chọn",
+  "search": "Tìm kiếm",
+  "download": "Tải xuống",
+  "all": "Tất cả",
+  "notifications": "Thông báo",
+  "traditionalTree": "GIA PHẢ TRUYỀN THỐNG",
+  "statGenerations": "Thế hệ",
+  "statBranches": "Chi họ",
+  "nextAnniversary": "Ngày giỗ sắp tới",
+  "viewCalendar": "Xem lịch",
+  "quickAccess": "Truy cập nhanh",
+  "shortcutTree": "Cây gia phả",
+  "shortcutKinship": "Tra cứu vai vế",
+  "shortcutHistory": "Lịch sử gia tộc",
+  "shortcutTemple": "Nhà thờ tổ",
+  "shortcutGraves": "Mộ phần",
+  "shortcutMemorial": "Tưởng niệm",
+  "exportTree": "Xuất gia phả",
+  "upcomingEvents": "Sự kiện sắp diễn ra",
+  "recentHeirlooms": "Kỷ vật gần đây",
+  "heirloomStore": "Kho kỷ vật",
+  "monthShort": "T{month}",
+  "@monthShort": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "lunarDate": "{date} Âm lịch",
+  "@lunarDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "lunarShort": "{date} ÂL",
+  "@lunarShort": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "lunarMonth": "Tháng {month} Âm lịch",
+  "@lunarMonth": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      }
+    }
+  },
+  "daysLeft": "{count, plural, =0{Hôm nay} other{Còn {count} ngày}}",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "eventPast": "Đã diễn ra",
+  "allDay": "Cả ngày",
+  "eventAnniversary": "Ngày giỗ",
+  "eventBirthday": "Sinh nhật",
+  "eventGathering": "Họp mặt",
+  "eventHoliday": "Lễ Tết",
+  "eventOther": "Khác",
+  "clanCalendar": "Lịch gia tộc",
+  "clanCalendarSubtitle": "Hỗ trợ song song Dương lịch & Âm lịch",
+  "monthYear": "Tháng {month}, {year}",
+  "@monthYear": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "monthYearShort": "Tháng {month}/{year}",
+  "@monthYearShort": {
+    "placeholders": {
+      "month": {
+        "type": "int"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "previousMonth": "Tháng trước",
+  "nextMonth": "Tháng sau",
+  "today": "Hôm nay",
+  "viewByMonth": "Xem theo tháng",
+  "viewAsList": "Danh sách",
+  "weekdaysShort": "T2,T3,T4,T5,T6,T7,CN",
+  "selectedDay": "Ngày đang chọn: {date}",
+  "@selectedDay": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noEvents": "Không có sự kiện gia tộc nào.",
+  "eventDetail": "Chi tiết sự kiện",
+  "place": "Địa điểm",
+  "placeHint": "Ví dụ: Nhà thờ tổ Dương Tộc",
+  "map": "Bản đồ",
+  "eventHonoree": "Thành viên được tưởng nhớ",
+  "eventOrganizer": "Người tổ chức",
+  "eventNotes": "Ghi chú & Hướng dẫn tham dự",
+  "attendanceTitle": "Xác nhận tham dự",
+  "attendGoing": "Tham dự",
+  "attendMaybe": "Chưa rõ",
+  "attendDeclined": "Vắng mặt",
+  "remindBefore": "Nhắc nhở trước {days} ngày",
+  "@remindBefore": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "addToDeviceCalendar": "Thêm vào lịch thiết bị",
+  "createEvent": "Tạo sự kiện",
+  "editEvent": "Sửa sự kiện",
+  "eventName": "Tên sự kiện *",
+  "eventNameHint": "Ví dụ: Giỗ Cụ Tổ Dương Văn Minh",
+  "eventType": "Loại sự kiện",
+  "relatedMember": "Thành viên liên quan",
+  "relatedMemberHint": "Ví dụ: Cụ Dương Văn Minh (Đời 4)",
+  "timeAndLunar": "Thời gian & Lịch âm",
+  "lunarCalendar": "Âm lịch",
+  "solarCalendar": "Dương lịch",
+  "date": "Ngày",
+  "startTime": "Giờ bắt đầu",
+  "allDayEvent": "Sự kiện cả ngày",
+  "repeatYearly": "Lặp lại hàng năm",
+  "repeatLunar": "Hàng năm theo âm lịch",
+  "repeatSolar": "Hàng năm theo dương lịch",
+  "repeatNone": "Không lặp",
+  "shortMonth": "Nếu năm không có ngày âm này (vd: 30 tháng thiếu)",
+  "shortMonthMove": "Chuyển sang ngày cuối tháng âm (29)",
+  "shortMonthSkip": "Bỏ qua năm đó",
+  "remindLabel": "Nhắc trước",
+  "days": "{count} ngày",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "custom": "Tùy chỉnh",
+  "note": "Ghi chú",
+  "eventNoteHint": "Hướng dẫn tham dự, lễ vật hoặc lưu ý cho con cháu…",
+  "audience": "Đối tượng nhận thông báo",
+  "audienceClan": "Toàn bộ gia tộc ({count} thành viên)",
+  "@audienceClan": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "audienceBranch": "Chỉ Chi 1",
+  "audienceAdmins": "Chỉ quản trị viên",
+  "saveEvent": "Lưu sự kiện",
+  "heirlooms": "Kỷ vật",
+  "heirloomStoreSubtitle": "Lưu giữ ký ức & tài liệu gia tộc",
+  "heirloomCount": "{count} kỷ vật",
+  "@heirloomCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "featuredAlbum": "Album nổi bật",
+  "familyCollections": "Bộ sưu tập gia đình",
+  "createAlbum": "Tạo album",
+  "newAlbum": "Tạo album mới",
+  "albumName": "Tên album",
+  "newAlbumHint": "Ví dụ: Lễ Vu Lan 2026",
+  "typePhoto": "Hình ảnh",
+  "typeVideo": "Video",
+  "typeDocument": "Tài liệu",
+  "typeStory": "Câu chuyện",
+  "generation": "Thế hệ",
+  "generationValue": "Đời {number}",
+  "@generationValue": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "time": "Thời gian",
+  "noHeirlooms": "Chưa có kỷ vật nào.",
+  "albumDetail": "Chi tiết album",
+  "createdOn": "Tạo ngày {date}",
+  "@createdOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "createdBy": "Người tạo: {name}",
+  "@createdBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "photosAndVideos": "Hình ảnh & Video",
+  "attachments": "Tài liệu đính kèm",
+  "photoIndex": "Ảnh {index} / {total}",
+  "@photoIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "addHeirloom": "Thêm kỷ vật",
+  "heirloomType": "Loại kỷ vật",
+  "uploading": "Đang tải lên ảnh kỷ niệm…",
+  "takePhoto": "Chụp ảnh",
+  "photoLibrary": "Thư viện",
+  "heirloomTitle": "Tiêu đề kỷ vật *",
+  "heirloomTitleHint": "Gói bánh tét ngày 29 Tết tại Tiền Giang",
+  "heirloomStory": "Mô tả / Câu chuyện phía sau",
+  "heirloomStoryHint": "Cả nhà cùng quây quần gói bánh tét bên bếp củi trước sân nhà thờ tổ.",
+  "dateOrPeriod": "Ngày / Khoảng thời gian",
+  "chooseAlbum": "Chọn album",
+  "tagMembers": "Gắn thẻ thành viên & thế hệ",
+  "tagMembersHint": "Ví dụ: Dương Thị Lan, Đời 6",
+  "visibility": "Phạm vi hiển thị",
+  "visibilityTagged": "Chỉ thành viên được gắn thẻ",
+  "saveHeirloom": "Lưu kỷ vật",
+  "settings": "Cài đặt",
+  "editProfile": "Chỉnh sửa hồ sơ",
+  "phoneNumber": "Số điện thoại",
+  "saveProfile": "Lưu hồ sơ",
+  "linkedMember": "Hồ sơ gia phả đã liên kết",
+  "myClan": "Gia tộc của tôi",
+  "clanInUse": "Gia tộc đang sử dụng",
+  "switchClan": "Chuyển đổi gia tộc",
+  "management": "Quản lý",
+  "manageClan": "Quản lý gia tộc",
+  "application": "Ứng dụng",
+  "securityAndPrivacy": "Bảo mật và quyền riêng tư",
+  "helpSupport": "Trợ giúp và hỗ trợ",
+  "aboutApp": "Giới thiệu ứng dụng",
+  "signOut": "Đăng xuất",
+  "signOutTitle": "Đăng xuất tài khoản?",
+  "signOutBody": "Bạn sẽ cần đăng nhập lại để tiếp tục truy cập cây gia phả và kỷ vật của {clan}.",
+  "@signOutBody": {
+    "placeholders": {
+      "clan": {
+        "type": "String"
+      }
+    }
+  },
+  "appearance": "Giao diện",
+  "displayMode": "Chế độ hiển thị",
+  "followSystem": "Theo hệ thống",
+  "themeLight": "Sáng",
+  "themeDark": "Tối",
+  "textSize": "Cỡ chữ",
+  "textSizeNormal": "Mặc định",
+  "textSizeLarge": "Lớn",
+  "textSizeExtraLarge": "Rất lớn",
+  "calendarAndNotices": "Lịch và thông báo",
+  "showLunar": "Hiển thị âm lịch",
+  "remindAnniversary": "Nhắc ngày giỗ",
+  "remindBirthday": "Nhắc sinh nhật",
+  "remindEvent": "Nhắc sự kiện gia tộc",
+  "activityNotice": "Thông báo hoạt động",
+  "data": "Dữ liệu",
+  "syncData": "Đồng bộ dữ liệu",
+  "syncNow": "Đồng bộ ngay",
+  "lastSync": "Đồng bộ gần nhất",
+  "neverSynced": "Chưa đồng bộ",
+  "manageCache": "Quản lý bộ nhớ đệm",
+  "information": "Thông tin",
+  "appVersion": "Phiên bản ứng dụng",
+  "sendFeedback": "Gửi phản hồi",
+  "feedbackLabel": "Góp ý của bạn",
+  "feedbackHint": "Điều bạn thích hoặc muốn cải thiện",
+  "feedbackSubmit": "Gửi góp ý",
+  "accountSecurity": "Bảo mật tài khoản",
+  "changePassword": "Thay đổi mật khẩu",
+  "changePasswordBody": "Cập nhật định kỳ để bảo vệ tài khoản cá nhân",
+  "twoStep": "Xác thực hai bước",
+  "twoStepBody": "Yêu cầu mã OTP khi đăng nhập trên thiết bị mới",
+  "biometric": "Khóa bằng sinh trắc học",
+  "biometricBody": "Dùng Face ID hoặc vân tay khi mở ứng dụng",
+  "signedInDevices": "Thiết bị đăng nhập",
+  "signedInDevicesBody": "{count} thiết bị đang hoạt động",
+  "@signedInDevicesBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "showBirthday": "Hiển thị ngày sinh",
+  "showBirthdayBody": "Cho phép thành viên trong họ xem ngày sinh",
+  "showContact": "Hiển thị thông tin liên hệ",
+  "showContactBody": "Hiển thị số điện thoại và email trên hồ sơ",
+  "showAddress": "Hiển thị địa chỉ",
+  "showAddressBody": "Hiển thị nơi ở hiện tại với người cùng chi họ",
+  "profileVisibility": "Phạm vi hiển thị hồ sơ",
+  "profileVisibilityBody": "Kiểm soát ai có thể xem trang cá nhân",
+  "withinClan": "Trong gia tộc",
+  "personalData": "Dữ liệu cá nhân",
+  "downloadMyData": "Tải xuống dữ liệu của tôi",
+  "manageDataAccess": "Quản lý quyền truy cập dữ liệu",
+  "deleteAccount": "Xóa tài khoản",
+  "deleteAccountBody": "Xóa tài khoản sẽ gỡ bỏ thông tin đăng nhập và quyền truy cập cá nhân của bạn. Hồ sơ gia phả lịch sử được gia tộc lưu giữ hợp pháp vẫn được bảo toàn trong cây gia phả dòng họ.",
+  "requestDeleteAccount": "Yêu cầu xóa tài khoản",
+  "securityChangeTitle": "Xác nhận thay đổi bảo mật",
+  "securityChangeBody": "Thay đổi này ảnh hưởng đến cách bạn đăng nhập và mở ứng dụng.",
+  "pickSolarDate": "Chọn ngày dương lịch"
 }

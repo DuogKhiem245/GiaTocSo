@@ -10,6 +10,7 @@ class ClanRepository {
     hometown: 'Tiền Giang, Việt Nam',
     memberCount: 128,
     generations: 7,
+    branches: 4,
     isAdmin: true,
   );
   static const _nguyen = Clan(
@@ -18,6 +19,7 @@ class ClanRepository {
     hometown: 'Bến Tre, Việt Nam',
     memberCount: 64,
     generations: 5,
+    branches: 2,
   );
 
   /// Các gia tộc đã tham gia.

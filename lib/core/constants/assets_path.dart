@@ -6,6 +6,7 @@ abstract final class AppAssets {
   static const String logo = '$_images/logo/logo.jpg';
   static const String motifTopLeft = '$_images/logo/motif_top_left.png';
   static const String motifBottomRight = '$_images/logo/motif_bottom_right.png';
+  static const String motifCard = '$_images/logo/motif_card.png';
 
   static const String onboarding1 = '$_images/onboarding/onboarding_1.jpg';
   static const String onboarding2 = '$_images/onboarding/onboarding_2.jpg';
@@ -17,4 +18,11 @@ abstract final class AppAssets {
   // Ảnh mẫu, thay bằng ảnh thật khi có dữ liệu.
   static const String clanCrest = '$_images/samples/clan_crest.jpg';
   static const String avatar = '$_images/samples/avatar.jpg';
+  static const String memberMinh = '$_images/samples/member_minh.jpg';
+  static const String memberHung = '$_images/samples/member_hung.jpg';
+  static const String ancestralHouse = '$_images/samples/ancestral_house.jpg';
+  static const String familyGathering = '$_images/samples/family_gathering.jpg';
+  static const String oldGenealogy = '$_images/samples/old_genealogy.jpg';
+  static const String banhTet = '$_images/samples/banh_tet.jpg';
+  static const String oldHouse = '$_images/samples/old_house.jpg';
 }
